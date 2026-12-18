@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffdf9;
+  --foreground: #1e1b1a;
+  --maroon: #8b0a12;
+  --maroon-dark: #5e060c;
+  --maroon-deep: #380206;
+  --amber: #f28c1b;
+  --amber-light: #ffb84d;
+  --ivory: #fffdf9;
+  --cream: #f7f1ea;
+  --sand: #efe5d8;
+  --gold-line: #c9a96e;
+  --muted: #5a524f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-maroon: #8b0a12;
+  --color-maroon-dark: #5e060c;
+  --color-amber: #f28c1b;
+  --color-amber-light: #ffb84d;
+  --color-ivory: #fffdf9;
+  --color-cream: #f7f1ea;
+  --color-gold: #c9a96e;
+  --font-sans: var(--font-jost), var(--font-inter), system-ui, sans-serif;
+  --font-serif: var(--font-playfair), var(--font-cormorant), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--ivory);
+  color: var(--foreground);
+  font-family: var(--font-jost), var(--font-inter), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-playfair), var(--font-cormorant), Georgia, serif;
+}
+
+.diamond-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+
+.diamond-divider::before,
+.diamond-divider::after {
+  content: "";
+  height: 1px;
+  flex: 1;
+  max-width: 140px;
+  background: linear-gradient(90deg, transparent, #c9a96e, transparent);
+}
+
+@keyframes sparklePulse {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.92) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(12deg);
+  }
+}
+
+.animate-sparkle {
+  animation: sparklePulse 3s ease-in-out infinite;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-ticker {
+  display: flex;
+  width: max-content;
+  animation: tickerScroll 36s linear infinite;
+}
+
+.animate-ticker:hover {
+  animation-play-state: paused;
+}

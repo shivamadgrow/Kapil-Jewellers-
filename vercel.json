@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "schedules": {
+    "refresh-bullion-rates": {
+      "schedule": "0 */6 * * *",
+      "path": "/api/cron/rates",
+      "requestMethod": "GET",
+      "timezone": "Asia/Kolkata"
+    }
+  }
+}

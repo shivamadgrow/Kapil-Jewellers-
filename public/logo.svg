@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Kapil Jewellers — A Govt Approved Valuer">
+  <defs>
+    <linearGradient id="amberGem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFB84D"/>
+      <stop offset="50%" stop-color="#F28C1B"/>
+      <stop offset="100%" stop-color="#D96B08"/>
+    </linearGradient>
+    <linearGradient id="amberFacet" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF0C2"/>
+      <stop offset="100%" stop-color="#F28C1B"/>
+    </linearGradient>
+    <linearGradient id="goldHairline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C9A96E" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#C9A96E" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#C9A96E" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp white/ivory circular seal with deep maroon border -->
+  <circle cx="120" cy="120" r="114" fill="#FFFDF9" stroke="#8B0A12" stroke-width="5.5"/>
+  <circle cx="120" cy="120" r="105" fill="none" stroke="#C9A96E" stroke-width="1.2"/>
+
+  <!-- Orange/amber diamond crest at top center -->
+  <g transform="translate(120, 62)">
+    <!-- Sparkle rays -->
+    <path d="M0 -34 L2.5 -24 L12 -21.5 L2.5 -19 L0 -9 L-2.5 -19 L-12 -21.5 L-2.5 -24 Z" fill="#FFB84D"/>
+    <path d="M27 -16 L28.5 -11 L33.5 -9.5 L28.5 -8 L27 -3 L25.5 -8 L20.5 -9.5 L25.5 -11 Z" fill="#F28C1B"/>
+    <circle cx="-25" cy="-12" r="2" fill="#FFB84D"/>
+    <!-- Diamond crown & pavilion -->
+    <polygon points="-22,-4 -12,-16 12,-16 22,-4 0,24" fill="url(#amberGem)" stroke="#8B0A12" stroke-width="1.6" stroke-linejoin="round"/>
+    <polygon points="-12,-16 12,-16 7,-4 -7,-4" fill="url(#amberFacet)" opacity="0.85"/>
+    <polygon points="-22,-4 -7,-4 0,24" fill="#D96B08" opacity="0.72"/>
+    <polygon points="-7,-4 7,-4 0,24" fill="#FFB84D" opacity="0.88"/>
+    <polygon points="7,-4 22,-4 0,24" fill="#F28C1B" opacity="0.9"/>
+    <line x1="-22" y1="-4" x2="22" y2="-4" stroke="#FFFDF9" stroke-width="1.1" opacity="0.8"/>
+  </g>
+
+  <!-- Wordmark -->
+  <text x="120" y="132" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="37" letter-spacing="4" fill="#8B0A12">KAPIL</text>
+  <line x1="50" y1="142" x2="190" y2="142" stroke="url(#goldHairline)" stroke-width="1.4"/>
+  <text x="120" y="164" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="21" letter-spacing="1.8" fill="#8B0A12">Jewellers</text>
+
+  <!-- Govt Approved Valuer Ribbon -->
+  <text x="120" y="191" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="8.4" letter-spacing="1.5" fill="#5E060C">A GOVT APPROVED VALUER</text>
+</svg>
