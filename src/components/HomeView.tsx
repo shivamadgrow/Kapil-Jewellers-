@@ -90,10 +90,10 @@ export function HomeView({
       {/* 3. Shop by Category */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <MotionReveal className="text-center max-w-2xl mx-auto mb-10 space-y-2.5">
-          <div className="diamond-divider text-xs font-bold uppercase tracking-[0.22em] text-[#8B0A12]">
+          <div className="diamond-divider text-xs font-bold uppercase tracking-[0.22em] text-[#141210]">
             <span>Curated Departments</span>
           </div>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A]">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210]">
             {t.shopByCategory}
           </h2>
           <p className="text-sm text-[#5A524F]">
@@ -107,9 +107,9 @@ export function HomeView({
             <Link
               key={cat.slug}
               href={`/${cat.slug}`}
-              className="group relative rounded-2xl bg-white border border-[#C9A96E]/35 overflow-hidden shadow-xs hover:shadow-xl hover:border-[#C9A96E] transition-all"
+              className="group relative rounded-2xl bg-white border border-[#C9A449]/35 overflow-hidden shadow-xs hover:shadow-xl hover:border-[#C9A449] transition-all"
             >
-              <div className="aspect-[4/3] bg-[#FFFDF9] overflow-hidden">
+              <div className="aspect-[4/3] bg-[#FDFBF6] overflow-hidden">
                 <img
                   src={cat.image}
                   alt={cat.name}
@@ -117,16 +117,16 @@ export function HomeView({
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="p-4 flex items-center justify-between gap-2 bg-gradient-to-b from-white to-[#F7F1EA]/60">
+              <div className="p-4 flex items-center justify-between gap-2 bg-gradient-to-b from-white to-[#F6F1E7]/60">
                 <div>
-                  <h3 className="font-display text-base sm:text-lg font-bold text-[#8B0A12] group-hover:text-[#5E060C]">
+                  <h3 className="font-display text-base sm:text-lg font-bold text-[#141210] group-hover:text-[#171411]">
                     {cat.name}
                   </h3>
                   <p className="text-[11px] text-[#5A524F]">
                     {cat.productCount ? `${cat.productCount}+ Designs` : "Explore Collection"}
                   </p>
                 </div>
-                <span className="h-8 w-8 rounded-full bg-[#F7F1EA] group-hover:bg-[#8B0A12] text-[#8B0A12] group-hover:text-white flex items-center justify-center transition-colors shrink-0">
+                <span className="h-8 w-8 rounded-full bg-[#F6F1E7] group-hover:bg-[#141210] text-[#141210] group-hover:text-white flex items-center justify-center transition-colors shrink-0">
                   <ArrowRight className="w-4 h-4" />
                 </span>
               </div>
@@ -136,26 +136,26 @@ export function HomeView({
       </section>
 
       {/* 4. Featured / New Arrivals */}
-      <section className="bg-[#F7F1EA]/70 border-y border-[#C9A96E]/30 py-16">
+      <section className="bg-[#F6F1E7]/70 border-y border-[#C9A449]/30 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
-              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8B0A12]">
+              <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#141210]">
                 ✦ Straight From Our Studio
               </p>
-              <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A] mt-1">
+              <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210] mt-1">
                 {t.featuredTitle}
               </h2>
             </div>
 
-            <div className="flex items-center gap-2 bg-white p-1 rounded-full border border-[#C9A96E]/40 self-start">
+            <div className="flex items-center gap-2 bg-white p-1 rounded-full border border-[#C9A449]/40 self-start">
               <button
                 type="button"
                 onClick={() => setActiveTab("featured")}
                 className={`px-4 py-1.5 rounded-full text-xs font-bold transition-colors ${
                   activeTab === "featured"
-                    ? "bg-[#8B0A12] text-white"
-                    : "text-[#5A524F] hover:text-[#8B0A12]"
+                    ? "bg-[#141210] text-white"
+                    : "text-[#5A524F] hover:text-[#141210]"
                 }`}
               >
                 Featured Signatures
@@ -165,8 +165,8 @@ export function HomeView({
                 onClick={() => setActiveTab("new")}
                 className={`px-4 py-1.5 rounded-full text-xs font-bold transition-colors ${
                   activeTab === "new"
-                    ? "bg-[#8B0A12] text-white"
-                    : "text-[#5A524F] hover:text-[#8B0A12]"
+                    ? "bg-[#141210] text-white"
+                    : "text-[#5A524F] hover:text-[#141210]"
                 }`}
               >
                 New Arrivals
@@ -187,9 +187,9 @@ export function HomeView({
           <div className="mt-10 text-center">
             <Link
               href="/collections"
-              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#8B0A12] text-white text-sm font-bold hover:bg-[#5E060C] shadow-md transition-all"
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-[#141210] text-white text-sm font-bold hover:bg-[#171411] shadow-md transition-all"
             >
-              View All 110+ Designs <ArrowRight className="w-4 h-4 text-[#FFB84D]" />
+              View All 110+ Designs <ArrowRight className="w-4 h-4 text-[#F5D061]" />
             </Link>
           </div>
         </div>
@@ -199,16 +199,16 @@ export function HomeView({
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-5">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#F7F1EA] border border-[#C9A96E]/50 text-xs font-bold text-[#8B0A12]">
-              <Hammer className="w-3.5 h-3.5 text-[#F28C1B]" />
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#F6F1E7] border border-[#C9A449]/50 text-xs font-bold text-[#141210]">
+              <Hammer className="w-3.5 h-3.5 text-[#D4A017]" />
               {t.factoryDirectTag}
             </div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A] leading-tight">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210] leading-tight">
               {t.manufacturingTitle}
             </h2>
             <p className="text-[#5A524F] leading-relaxed">
               Unlike typical retail showrooms that buy finished stock through layers of
-              middlemen, <strong>Kapil Jewellers</strong> operates its own in-house
+              middlemen, <strong>Suvarna Shilpi Jewellers</strong> operates its own in-house
               manufacturing & handcraft division right in Ahmedabad. From precision-woven
               22K rope & box chains to handcrafted antique Kundan and 18K designer diamond
               settings, designs travel directly from our workshop bench to you.
@@ -220,8 +220,8 @@ export function HomeView({
                 "18K Diamond Micro-Setting Studio",
                 "Custom Bridal & Heirloom Remake Orders",
               ].map((pt) => (
-                <div key={pt} className="flex items-center gap-2 text-[#1E1B1A] font-medium">
-                  <CheckCircle2 className="w-4 h-4 text-[#F28C1B] shrink-0" />
+                <div key={pt} className="flex items-center gap-2 text-[#141210] font-medium">
+                  <CheckCircle2 className="w-4 h-4 text-[#D4A017] shrink-0" />
                   <span>{pt}</span>
                 </div>
               ))}
@@ -229,13 +229,13 @@ export function HomeView({
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/custom-jewellery"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#8B0A12] text-white text-sm font-bold hover:bg-[#5E060C]"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#141210] text-white text-sm font-bold hover:bg-[#171411]"
               >
-                Design Custom Jewellery <ArrowRight className="w-4 h-4 text-[#FFB84D]" />
+                Design Custom Jewellery <ArrowRight className="w-4 h-4 text-[#F5D061]" />
               </Link>
               <Link
                 href="/chains"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#8B0A12] text-[#8B0A12] text-sm font-bold hover:bg-[#F7F1EA]"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#141210] text-[#141210] text-sm font-bold hover:bg-[#F6F1E7]"
               >
                 Explore Factory Chains
               </Link>
@@ -243,14 +243,14 @@ export function HomeView({
           </div>
 
           <div className="lg:col-span-6 grid grid-cols-2 gap-4">
-            <div className="rounded-2xl overflow-hidden border border-[#C9A96E]/40 shadow-md">
+            <div className="rounded-2xl overflow-hidden border border-[#C9A449]/40 shadow-md">
               <img
                 src="/products/cat-antique.webp"
                 alt="Handcrafted antique jewellery workshop"
                 className="w-full aspect-square object-cover"
               />
             </div>
-            <div className="rounded-2xl overflow-hidden border border-[#C9A96E]/40 shadow-md mt-6">
+            <div className="rounded-2xl overflow-hidden border border-[#C9A449]/40 shadow-md mt-6">
               <img
                 src="/products/cat-chains.webp"
                 alt="In-house gold chain manufacturing"
@@ -262,17 +262,17 @@ export function HomeView({
       </section>
 
       {/* 6. Wholesale B2B + 7. Old Gold/Silver Buyback Dual Royal Split */}
-      <section className="bg-gradient-to-br from-[#5E060C] via-[#8B0A12] to-[#380206] text-[#FFFDF9] py-16 border-y border-[#C9A96E]/40">
+      <section className="bg-gradient-to-br from-[#171411] via-[#141210] to-[#090807] text-[#FDFBF6] py-16 border-y border-[#C9A449]/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-8">
           {/* Wholesale B2B Card */}
-          <div className="rounded-3xl bg-white/8 backdrop-blur-xs border border-[#C9A96E]/45 p-7 sm:p-9 space-y-5">
-            <span className="inline-block px-3 py-1 rounded-full bg-[#F28C1B] text-[#1E1B1A] text-[11px] font-bold uppercase tracking-wider">
+          <div className="rounded-3xl bg-white/8 backdrop-blur-xs border border-[#C9A449]/45 p-7 sm:p-9 space-y-5">
+            <span className="inline-block px-3 py-1 rounded-full bg-[#D4A017] text-[#141210] text-[11px] font-bold uppercase tracking-wider">
               B2B Wholesale Division
             </span>
             <h3 className="font-display text-2xl sm:text-3xl font-bold text-white">
               {t.wholesaleTitle}
             </h3>
-            <p className="text-sm text-[#EFE5D8]/90 leading-relaxed">
+            <p className="text-sm text-[#EDE4D3]/90 leading-relaxed">
               Serving jewellery retailers across Gujarat & India as <strong>18 Karat
               jewellery wholesalers</strong>, <strong>ring wholesalers</strong>,{" "}
               <strong>chain manufacturers</strong>,{" "}
@@ -282,28 +282,28 @@ export function HomeView({
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/wholesale"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#FFB84D] text-[#1E1B1A] text-xs font-bold hover:bg-[#FFD180]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#F5D061] text-[#141210] text-xs font-bold hover:bg-[#F7E3A1]"
               >
                 Wholesale Portal & Login <ArrowRight className="w-4 h-4" />
               </Link>
               <a
                 href="/api/catalogue/pdf?type=wholesale"
-                download="Kapil-Jewellers-Wholesale-Catalogue.pdf"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#FFE0A3]/60 text-white text-xs font-semibold hover:bg-white/15"
+                download="Suvarna-Shilpi-Wholesale-Catalogue.pdf"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#F7E3A1]/60 text-white text-xs font-semibold hover:bg-white/15"
               >
-                <FileDown className="w-4 h-4 text-[#FFB84D]" />
+                <FileDown className="w-4 h-4 text-[#F5D061]" />
                 Download PDF Catalogue
               </a>
             </div>
           </div>
 
           {/* Old Gold / Silver Buyback Card */}
-          <div className="rounded-3xl bg-[#FFFDF9] text-[#1E1B1A] border-2 border-[#C9A96E] p-7 sm:p-9 space-y-5 shadow-2xl">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#8B0A12] text-[#FFB84D] text-[11px] font-bold uppercase tracking-wider">
+          <div className="rounded-3xl bg-[#FDFBF6] text-[#141210] border-2 border-[#C9A449] p-7 sm:p-9 space-y-5 shadow-2xl">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#141210] text-[#F5D061] text-[11px] font-bold uppercase tracking-wider">
               <ShieldCheck className="w-3.5 h-3.5" />
               Govt Approved Valuer Desk
             </span>
-            <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#8B0A12]">
+            <h3 className="font-display text-2xl sm:text-3xl font-bold text-[#141210]">
               {t.buybackTitle}
             </h3>
             <p className="text-sm text-[#5A524F] leading-relaxed">
@@ -314,13 +314,13 @@ export function HomeView({
             <div className="flex flex-wrap gap-3 pt-2">
               <Link
                 href="/sell-old-gold"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#8B0A12] text-white text-xs font-bold hover:bg-[#5E060C]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#141210] text-white text-xs font-bold hover:bg-[#171411]"
               >
-                Open Instant Value Calculator <ArrowRight className="w-4 h-4 text-[#FFB84D]" />
+                Open Instant Value Calculator <ArrowRight className="w-4 h-4 text-[#F5D061]" />
               </Link>
               <Link
                 href="/valuation-services"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#8B0A12] text-[#8B0A12] text-xs font-bold hover:bg-[#F7F1EA]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#141210] text-[#141210] text-xs font-bold hover:bg-[#F6F1E7]"
               >
                 Official Valuation Certificate
               </Link>
@@ -331,17 +331,17 @@ export function HomeView({
 
       {/* 8. Diamond Collection Banner */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-16">
-        <div className="relative rounded-3xl overflow-hidden bg-[#1E1B1A] text-white border border-[#C9A96E]/50 shadow-xl">
+        <div className="relative rounded-3xl overflow-hidden bg-[#141210] text-white border border-[#C9A449]/50 shadow-xl">
           <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7 p-8 sm:p-12 space-y-4">
-              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#FFB84D]">
+              <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-[#F5D061]">
                 <Sparkles className="w-4 h-4" />
                 IGI Certified VVS-EF Studio
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-bold leading-tight">
                 Designer Diamond Jewellery & Solitaires
               </h2>
-              <p className="text-sm sm:text-base text-[#EFE5D8]/85 max-w-xl leading-relaxed">
+              <p className="text-sm sm:text-base text-[#EDE4D3]/85 max-w-xl leading-relaxed">
                 Every solitaire ring, tennis bracelet, tanmaniya mangalsutra, and bridal
                 diamond choker is precision-set in our 18K diamond workshop—combining
                 wholesale value with showroom certification.
@@ -349,7 +349,7 @@ export function HomeView({
               <div className="pt-2">
                 <Link
                   href="/diamond-jewellery"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#F28C1B] to-[#FFB84D] text-[#1E1B1A] text-sm font-bold hover:brightness-105"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#D4A017] to-[#F5D061] text-[#141210] text-sm font-bold hover:brightness-105"
                 >
                   Explore Diamond Showroom <ArrowRight className="w-4 h-4" />
                 </Link>
@@ -358,7 +358,7 @@ export function HomeView({
             <div className="lg:col-span-5">
               <img
                 src="/products/hero-diamond.webp"
-                alt="Kapil Jewellers Diamond Collection"
+                alt="Suvarna Shilpi Jewellers Diamond Collection"
                 className="w-full h-64 lg:h-80 object-cover"
               />
             </div>
@@ -370,16 +370,16 @@ export function HomeView({
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
           <div>
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8B0A12]">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#141210]">
               Bullion & Numismatics
             </p>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A] mt-1">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210] mt-1">
               24K Gold Coins, 999 Silver Bars & Old Collectible Coins
             </h2>
           </div>
           <Link
             href="/old-coins"
-            className="text-sm font-bold text-[#8B0A12] hover:text-[#F28C1B] inline-flex items-center gap-1"
+            className="text-sm font-bold text-[#141210] hover:text-[#D4A017] inline-flex items-center gap-1"
           >
             View All Collectible Coins <ArrowRight className="w-4 h-4" />
           </Link>
@@ -393,13 +393,13 @@ export function HomeView({
       </section>
 
       {/* 10. Why Choose Us */}
-      <section className="bg-[#F7F1EA] border-y border-[#C9A96E]/35 py-16">
+      <section className="bg-[#F6F1E7] border-y border-[#C9A449]/35 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
           <div className="text-center max-w-2xl mx-auto mb-12 space-y-2">
-            <div className="diamond-divider text-xs font-bold uppercase tracking-[0.2em] text-[#8B0A12]">
-              <span>The Kapil Promise</span>
+            <div className="diamond-divider text-xs font-bold uppercase tracking-[0.2em] text-[#141210]">
+              <span>The Suvarna Shilpi Promise</span>
             </div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A]">
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210]">
               {t.whyChooseTitle}
             </h2>
           </div>
@@ -410,12 +410,12 @@ export function HomeView({
               return (
                 <div
                   key={item.title}
-                  className="rounded-2xl bg-white border border-[#C9A96E]/40 p-5 shadow-xs space-y-3"
+                  className="rounded-2xl bg-white border border-[#C9A449]/40 p-5 shadow-xs space-y-3"
                 >
-                  <div className="h-11 w-11 rounded-xl bg-[#8B0A12] text-[#FFB84D] flex items-center justify-center">
+                  <div className="h-11 w-11 rounded-xl bg-[#141210] text-[#F5D061] flex items-center justify-center">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h3 className="font-display text-lg font-bold text-[#8B0A12]">
+                  <h3 className="font-display text-lg font-bold text-[#141210]">
                     {item.title}
                   </h3>
                   <p className="text-xs text-[#5A524F] leading-relaxed">{item.desc}</p>
@@ -429,10 +429,10 @@ export function HomeView({
       {/* 11. Testimonials */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-16">
         <div className="text-center max-w-xl mx-auto mb-10">
-          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#8B0A12]">
+          <p className="text-xs font-bold uppercase tracking-[0.2em] text-[#141210]">
             Voices of Trust
           </p>
-          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A] mt-1">
+          <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210] mt-1">
             Loved Across Ahmedabad & Gujarat
           </h2>
         </div>
@@ -441,20 +441,20 @@ export function HomeView({
           {settings.testimonials.map((item) => (
             <div
               key={item.id}
-              className="rounded-2xl bg-white border border-[#C9A96E]/40 p-6 flex flex-col justify-between gap-4 shadow-xs"
+              className="rounded-2xl bg-white border border-[#C9A449]/40 p-6 flex flex-col justify-between gap-4 shadow-xs"
             >
               <div className="space-y-3">
-                <div className="flex gap-1 text-[#F28C1B]">
+                <div className="flex gap-1 text-[#D4A017]">
                   {Array.from({ length: item.rating || 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-[#F28C1B]" />
+                    <Star key={i} className="w-4 h-4 fill-[#D4A017]" />
                   ))}
                 </div>
-                <p className="text-sm text-[#1E1B1A] leading-relaxed italic">
+                <p className="text-sm text-[#141210] leading-relaxed italic">
                   &ldquo;{item.quote}&rdquo;
                 </p>
               </div>
-              <div className="pt-3 border-t border-[#F7F1EA]">
-                <p className="text-sm font-bold text-[#8B0A12]">{item.name}</p>
+              <div className="pt-3 border-t border-[#F6F1E7]">
+                <p className="text-sm font-bold text-[#141210]">{item.name}</p>
                 <p className="text-[11px] text-[#5A524F]">
                   {item.location} • {item.category}
                 </p>
@@ -465,32 +465,32 @@ export function HomeView({
       </section>
 
       {/* 12. Showroom Location + Map */}
-      <section className="bg-[#FFFDF9] border-t border-[#C9A96E]/35 py-16">
+      <section className="bg-[#FDFBF6] border-t border-[#C9A449]/35 py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-5 space-y-5">
-            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8B0A12]">
-              <Award className="w-4 h-4 text-[#F28C1B]" />
+            <div className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#141210]">
+              <Award className="w-4 h-4 text-[#D4A017]" />
               Visit Our Flagship Showroom
             </div>
-            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A]">
-              Kapil Jewellers — Navrangpura, C.G. Road
+            <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#141210]">
+              Suvarna Shilpi Jewellers — Navrangpura, C.G. Road
             </h2>
             <div className="space-y-3 text-sm text-[#5A524F]">
               <p className="flex items-start gap-2.5">
-                <MapPin className="w-5 h-5 text-[#8B0A12] shrink-0 mt-0.5" />
+                <MapPin className="w-5 h-5 text-[#141210] shrink-0 mt-0.5" />
                 <span>{settings.address}</span>
               </p>
               <p className="flex items-center gap-2.5">
-                <Phone className="w-5 h-5 text-[#8B0A12] shrink-0" />
+                <Phone className="w-5 h-5 text-[#141210] shrink-0" />
                 <a
                   href={`tel:${settings.phone.replace(/\s+/g, "")}`}
-                  className="font-bold text-[#1E1B1A] hover:text-[#8B0A12]"
+                  className="font-bold text-[#141210] hover:text-[#141210]"
                 >
                   {settings.phone}
                 </a>
               </p>
               <p className="flex items-center gap-2.5">
-                <Clock className="w-5 h-5 text-[#8B0A12] shrink-0" />
+                <Clock className="w-5 h-5 text-[#141210] shrink-0" />
                 <span>{settings.hours}</span>
               </p>
             </div>
@@ -499,9 +499,9 @@ export function HomeView({
                 href={settings.googleBusinessUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#8B0A12] text-white text-xs font-bold hover:bg-[#5E060C]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#141210] text-white text-xs font-bold hover:bg-[#171411]"
               >
-                <MapPin className="w-4 h-4 text-[#FFB84D]" />
+                <MapPin className="w-4 h-4 text-[#F5D061]" />
                 Get Directions
               </a>
               <a
@@ -511,17 +511,17 @@ export function HomeView({
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#8B0A12] text-[#8B0A12] text-xs font-bold hover:bg-[#F7F1EA]"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-[#141210] text-[#141210] text-xs font-bold hover:bg-[#F6F1E7]"
               >
-                <MessageCircle className="w-4 h-4 text-[#F28C1B]" />
+                <MessageCircle className="w-4 h-4 text-[#D4A017]" />
                 WhatsApp Showroom
               </a>
             </div>
           </div>
 
-          <div className="lg:col-span-7 rounded-3xl overflow-hidden border-2 border-[#C9A96E]/50 shadow-lg h-80 sm:h-96 bg-[#F7F1EA]">
+          <div className="lg:col-span-7 rounded-3xl overflow-hidden border-2 border-[#C9A449]/50 shadow-lg h-80 sm:h-96 bg-[#F6F1E7]">
             <iframe
-              title="Kapil Jewellers Navrangpura Ahmedabad Location"
+              title="Suvarna Shilpi Jewellers Navrangpura Ahmedabad Location"
               src={settings.googleMapsEmbedUrl}
               className="w-full h-full border-0"
               loading="lazy"

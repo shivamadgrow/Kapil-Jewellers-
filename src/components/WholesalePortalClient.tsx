@@ -53,25 +53,25 @@ export function WholesalePortalClient({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-14">
       {/* Hero */}
-      <div className="rounded-3xl bg-gradient-to-br from-[#5E060C] via-[#8B0A12] to-[#380206] text-white p-8 sm:p-12 border border-[#C9A96E]/50 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="rounded-3xl bg-gradient-to-br from-[#171411] via-[#141210] to-[#090807] text-white p-8 sm:p-12 border border-[#C9A449]/50 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4">
-          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F28C1B] text-[#1E1B1A] text-xs font-bold uppercase tracking-wider">
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#D4A017] text-[#141210] text-xs font-bold uppercase tracking-wider">
             <Building2 className="w-3.5 h-3.5" />
             B2B Wholesale & Manufacturing
           </span>
           <h1 className="font-display text-3xl sm:text-5xl font-bold leading-tight">
             18K Gold, Diamond, Chain, Ring & Coin Wholesalers in Ahmedabad
           </h1>
-          <p className="text-sm sm:text-base text-[#EFE5D8]/90 leading-relaxed">
-            Kapil Jewellers supplies retail showrooms and corporate buyers with in-house
+          <p className="text-sm sm:text-base text-[#EDE4D3]/90 leading-relaxed">
+            Suvarna Shilpi Jewellers supplies retail showrooms and corporate buyers with in-house
             manufactured 22K/18K chains, casting & hand-crafted ring lots, IGI-certified
             designer diamond jewellery, and 24K/999 bullion coin trays.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <a
               href="/api/catalogue/pdf?type=wholesale"
-              download="Kapil-Jewellers-Wholesale-Catalogue.pdf"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FFB84D] text-[#1E1B1A] text-sm font-bold hover:bg-[#FFD180]"
+              download="Suvarna-Shilpi-Wholesale-Catalogue.pdf"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#F5D061] text-[#141210] text-sm font-bold hover:bg-[#F7E3A1]"
             >
               <FileDown className="w-4 h-4" />
               Download Live PDF Catalogue
@@ -86,11 +86,11 @@ export function WholesalePortalClient({
         </div>
 
         {/* Approved Dealer Login Panel */}
-        <div className="lg:col-span-5 rounded-2xl bg-[#FFFDF9] text-[#1E1B1A] p-6 border-2 border-[#C9A96E] shadow-xl">
+        <div className="lg:col-span-5 rounded-2xl bg-[#FDFBF6] text-[#141210] p-6 border-2 border-[#C9A449] shadow-xl">
           {dealerUser ? (
             <div className="space-y-3">
-              <div className="flex items-center gap-2 text-[#8B0A12] font-bold">
-                <Unlock className="w-5 h-5 text-[#F28C1B]" />
+              <div className="flex items-center gap-2 text-[#141210] font-bold">
+                <Unlock className="w-5 h-5 text-[#D4A017]" />
                 <span>Approved Wholesale Session Active</span>
               </div>
               <p className="text-sm font-semibold">{dealerUser.name}</p>
@@ -106,15 +106,15 @@ export function WholesalePortalClient({
               <button
                 type="button"
                 onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#8B0A12] text-[#8B0A12] text-xs font-bold hover:bg-[#F7F1EA]"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#141210] text-[#141210] text-xs font-bold hover:bg-[#F6F1E7]"
               >
                 <LogOut className="w-3.5 h-3.5" /> Sign Out
               </button>
             </div>
           ) : (
             <form onSubmit={handleLogin} className="space-y-3">
-              <div className="flex items-center gap-2 text-[#8B0A12]">
-                <Lock className="w-4 h-4 text-[#F28C1B]" />
+              <div className="flex items-center gap-2 text-[#141210]">
+                <Lock className="w-4 h-4 text-[#D4A017]" />
                 <h2 className="font-display text-lg font-bold">
                   Approved Dealer Login
                 </h2>
@@ -129,7 +129,7 @@ export function WholesalePortalClient({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Dealer Email"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/60 text-sm"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/60 text-sm"
               />
               <input
                 type="password"
@@ -137,7 +137,7 @@ export function WholesalePortalClient({
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="Password"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/60 text-sm"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/60 text-sm"
               />
               {authError && (
                 <p className="text-xs text-red-700 font-semibold">{authError}</p>
@@ -145,7 +145,7 @@ export function WholesalePortalClient({
               <button
                 type="submit"
                 disabled={loading}
-                className="w-full py-2.5 rounded-xl bg-[#8B0A12] text-white text-sm font-bold hover:bg-[#5E060C]"
+                className="w-full py-2.5 rounded-xl bg-[#141210] text-white text-sm font-bold hover:bg-[#171411]"
               >
                 {loading ? "Signing in..." : "Unlock Dealer Rates"}
               </button>
@@ -176,9 +176,9 @@ export function WholesalePortalClient({
         ].map((card) => (
           <div
             key={card.title}
-            className="rounded-2xl bg-white border border-[#C9A96E]/45 p-5 shadow-xs space-y-2"
+            className="rounded-2xl bg-white border border-[#C9A449]/45 p-5 shadow-xs space-y-2"
           >
-            <h3 className="font-display text-lg font-bold text-[#8B0A12]">
+            <h3 className="font-display text-lg font-bold text-[#141210]">
               {card.title}
             </h3>
             <p className="text-xs text-[#5A524F] leading-relaxed">{card.desc}</p>
@@ -189,7 +189,7 @@ export function WholesalePortalClient({
       {/* Wholesale Lots Grid */}
       <section className="space-y-6">
         <div>
-          <h2 className="font-display text-3xl font-bold text-[#1E1B1A]">
+          <h2 className="font-display text-3xl font-bold text-[#141210]">
             Active B2B Wholesale Lots
           </h2>
           <p className="text-sm text-[#5A524F]">

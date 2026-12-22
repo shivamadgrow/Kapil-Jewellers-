@@ -18,16 +18,16 @@ export async function GET(request: Request) {
 
   const doc = new jsPDF({ orientation: "portrait", unit: "mm", format: "a4" });
 
-  // Cover Header
-  doc.setFillColor(139, 10, 18); // Deep Maroon #8B0A12
+  // Cover Header (Obsidian Black & Imperial 24K Gold)
+  doc.setFillColor(20, 18, 16); // Obsidian #141210
   doc.rect(0, 0, 210, 42, "F");
-  doc.setTextColor(255, 253, 249);
+  doc.setTextColor(245, 208, 97); // Imperial Gold #F5D061
   doc.setFont("times", "bold");
   doc.setFontSize(22);
-  doc.text("KAPIL JEWELLERS", 15, 18);
+  doc.text("SUVARNA SHILPI JEWELLERS", 15, 18);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(10);
-  doc.setTextColor(255, 184, 77);
+  doc.setTextColor(212, 160, 23);
   doc.text(
     `${settings.tagline.toUpperCase()} • TRUSTED SINCE ${settings.trustedSinceYear}`,
     15,
@@ -35,14 +35,14 @@ export async function GET(request: Request) {
   );
   doc.setFont("helvetica", "normal");
   doc.setFontSize(9);
-  doc.setTextColor(255, 245, 230);
+  doc.setTextColor(246, 241, 231);
   doc.text(settings.address.slice(0, 95), 15, 32);
   doc.text(`Phone / WhatsApp: ${settings.phone}  |  ${settings.hours}`, 15, 37);
 
   // Live Bullion Summary Strip
-  doc.setFillColor(247, 241, 234);
+  doc.setFillColor(246, 241, 231);
   doc.rect(12, 47, 186, 16, "F");
-  doc.setTextColor(30, 27, 26);
+  doc.setTextColor(20, 18, 16);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(9);
   const rateLine = rates
@@ -55,7 +55,7 @@ export async function GET(request: Request) {
   let y = 72;
   doc.setFont("times", "bold");
   doc.setFontSize(14);
-  doc.setTextColor(139, 10, 18);
+  doc.setTextColor(20, 18, 16);
   doc.text(
     type === "wholesale"
       ? "Wholesale & Factory-Direct Jewellery Catalogue"
@@ -65,9 +65,9 @@ export async function GET(request: Request) {
   );
   y += 8;
 
-  doc.setFillColor(94, 6, 12);
+  doc.setFillColor(20, 18, 16);
   doc.rect(12, y, 186, 8, "F");
-  doc.setTextColor(255, 253, 249);
+  doc.setTextColor(245, 208, 97);
   doc.setFont("helvetica", "bold");
   doc.setFontSize(8.5);
   doc.text("SKU", 15, y + 5.5);
@@ -105,7 +105,7 @@ export async function GET(request: Request) {
   return new NextResponse(pdfBuffer, {
     headers: {
       "Content-Type": "application/pdf",
-      "Content-Disposition": `attachment; filename="Kapil-Jewellers-${type}-Catalogue.pdf"`,
+      "Content-Disposition": `attachment; filename="Suvarna-Shilpi-${type}-Catalogue.pdf"`,
     },
   });
 }

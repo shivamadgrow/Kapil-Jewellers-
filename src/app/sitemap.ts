@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { getCategories, getProducts, getBlogPosts } from "@/lib/data";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://kapiljewellers.vercel.app";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://suvarnashilpi.vercel.app";
   const now = new Date();
 
   const staticRoutes = [

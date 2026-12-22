@@ -55,13 +55,13 @@ export function BuybackCalculator({
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
       {/* Calculator Panel */}
-      <div className="lg:col-span-6 rounded-2xl bg-gradient-to-br from-[#FFFDF9] to-[#F7F1EA] border-2 border-[#C9A96E]/60 p-6 sm:p-8 shadow-md space-y-6">
+      <div className="lg:col-span-6 rounded-2xl bg-gradient-to-br from-[#FDFBF6] to-[#F6F1E7] border-2 border-[#C9A449]/60 p-6 sm:p-8 shadow-md space-y-6">
         <div className="flex items-center gap-3">
-          <div className="p-3 rounded-xl bg-[#8B0A12] text-[#FFB84D]">
+          <div className="p-3 rounded-xl bg-[#141210] text-[#F5D061]">
             <Calculator className="w-6 h-6" />
           </div>
           <div>
-            <h2 className="font-display text-2xl font-bold text-[#8B0A12]">
+            <h2 className="font-display text-2xl font-bold text-[#141210]">
               Instant Old Gold & Silver Estimator
             </h2>
             <p className="text-xs text-[#5A524F]">
@@ -83,8 +83,8 @@ export function BuybackCalculator({
                 onClick={() => handleMetalChange(m)}
                 className={`py-3 rounded-xl font-bold text-sm border transition-all ${
                   metal === m
-                    ? "bg-[#8B0A12] text-white border-[#8B0A12] shadow-sm"
-                    : "bg-white text-[#1E1B1A] border-[#C9A96E]/50 hover:border-[#8B0A12]"
+                    ? "bg-[#141210] text-white border-[#141210] shadow-sm"
+                    : "bg-white text-[#141210] border-[#C9A449]/50 hover:border-[#141210]"
                 }`}
               >
                 {m === "GOLD" ? "Old Gold / Coins" : "Old Silver / Coins"}
@@ -101,7 +101,7 @@ export function BuybackCalculator({
           <select
             value={purity}
             onChange={(e) => setPurity(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl border border-[#C9A96E]/60 bg-white text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+            className="w-full px-4 py-3 rounded-xl border border-[#C9A449]/60 bg-white text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
           >
             {purityOptions.map((opt) => (
               <option key={opt.value} value={opt.value}>
@@ -122,28 +122,28 @@ export function BuybackCalculator({
             step="0.1"
             value={weight}
             onChange={(e) => setWeight(e.target.value)}
-            className="w-full px-4 py-3 rounded-xl border border-[#C9A96E]/60 bg-white text-lg font-bold text-[#8B0A12] focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+            className="w-full px-4 py-3 rounded-xl border border-[#C9A449]/60 bg-white text-lg font-bold text-[#141210] focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
           />
         </div>
 
         {/* Live Result Box */}
-        <div className="rounded-2xl bg-[#5E060C] text-[#FFFDF9] p-6 space-y-3 border border-[#C9A96E]/60">
-          <div className="flex items-center justify-between text-xs text-[#FFE0A3]">
+        <div className="rounded-2xl bg-[#171411] text-[#FDFBF6] p-6 space-y-3 border border-[#C9A449]/60">
+          <div className="flex items-center justify-between text-xs text-[#F7E3A1]">
             <span>Reference Rate ({purity})</span>
             <span className="font-semibold">
               {formatINR(estimate.ratePerGram)} / gram
             </span>
           </div>
-          <div className="flex items-center justify-between text-xs text-[#EFE5D8]/80">
+          <div className="flex items-center justify-between text-xs text-[#EDE4D3]/80">
             <span>Gross Bullion Value ({weightNum.toFixed(2)} g)</span>
             <span>{formatINR(estimate.grossValue)}</span>
           </div>
-          <div className="flex items-center justify-between text-xs text-[#EFE5D8]/80">
+          <div className="flex items-center justify-between text-xs text-[#EDE4D3]/80">
             <span>Refining / Melting Deduction ({estimate.deductionPct}%)</span>
             <span>- {formatINR(estimate.deductionAmount)}</span>
           </div>
-          <div className="pt-3 border-t border-[#C9A96E]/35 flex items-baseline justify-between">
-            <span className="text-sm font-semibold text-[#FFB84D]">
+          <div className="pt-3 border-t border-[#C9A449]/35 flex items-baseline justify-between">
+            <span className="text-sm font-semibold text-[#F5D061]">
               Estimated Instant Payout
             </span>
             <span className="font-display text-3xl font-bold text-white">
@@ -152,8 +152,8 @@ export function BuybackCalculator({
           </div>
         </div>
 
-        <div className="flex items-start gap-2.5 text-xs text-[#5A524F] bg-white/80 rounded-xl p-3.5 border border-[#C9A96E]/35">
-          <AlertCircle className="w-4 h-4 text-[#8B0A12] shrink-0 mt-0.5" />
+        <div className="flex items-start gap-2.5 text-xs text-[#5A524F] bg-white/80 rounded-xl p-3.5 border border-[#C9A449]/35">
+          <AlertCircle className="w-4 h-4 text-[#141210] shrink-0 mt-0.5" />
           <p>
             <strong>Valuation Disclaimer:</strong> Final payout depends on non-destructive
             XRF / Karatmeter purity verification, stone/wax weight deduction, and live spot
@@ -161,8 +161,8 @@ export function BuybackCalculator({
           </p>
         </div>
 
-        <div className="flex items-center gap-2 text-xs font-semibold text-[#8B0A12]">
-          <ShieldCheck className="w-4 h-4 text-[#F28C1B]" />
+        <div className="flex items-center gap-2 text-xs font-semibold text-[#141210]">
+          <ShieldCheck className="w-4 h-4 text-[#D4A017]" />
           <span>Govt Approved Valuer • Instant RTGS / NEFT / UPI Settlement</span>
         </div>
       </div>

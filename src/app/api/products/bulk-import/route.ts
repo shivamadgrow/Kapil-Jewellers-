@@ -101,7 +101,7 @@ export async function POST(request: Request) {
       const fixedPrice = row.fixedPrice ? Number(row.fixedPrice) : null;
       const shortDescription =
         String(row.shortDescription || "").trim() ||
-        `${name} in ${purity} ${metal.toLowerCase()} crafted by Kapil Jewellers.`;
+        `${name} in ${purity} ${metal.toLowerCase()} crafted by Suvarna Shilpi Jewellers.`;
       const description = String(row.description || "").trim() || shortDescription;
       const tags = String(row.tags || "")
         .split(",")
@@ -157,7 +157,7 @@ export async function POST(request: Request) {
           priceOnRequest: toBool(row.priceOnRequest),
           isFeatured: toBool(row.isFeatured),
           isNewArrival: toBool(row.isNewArrival),
-          seoTitle: `${name} (${purity}) | Kapil Jewellers Ahmedabad`,
+          seoTitle: `${name} (${purity}) | Suvarna Shilpi Jewellers Ahmedabad`,
           seoDescription: shortDescription,
           altText: `${name} in ${purity} ${metal.toLowerCase()}`,
         },

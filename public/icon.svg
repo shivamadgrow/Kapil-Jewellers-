@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <circle cx="32" cy="32" r="30" fill="#FFFDF9" stroke="#8B0A12" stroke-width="3.5"/>
-  <path d="M32 10 L33.4 14.2 L37.6 15.6 L33.4 17 L32 21.2 L30.6 17 L26.4 15.6 L30.6 14.2 Z" fill="#FFB84D"/>
-  <polygon points="18,26 24,18 40,18 46,26 32,48" fill="#F28C1B" stroke="#8B0A12" stroke-width="1.5" stroke-linejoin="round"/>
-  <polygon points="24,18 40,18 37,26 27,26" fill="#FFD180"/>
-  <polygon points="27,26 37,26 32,48" fill="#FFB84D"/>
-  <line x1="18" y1="26" x2="46" y2="26" stroke="#FFFDF9" stroke-width="1"/>
+  <defs>
+    <linearGradient id="iconGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="50%" stop-color="#D4A017"/>
+      <stop offset="100%" stop-color="#9A6D08"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="#12100E" stroke="url(#iconGold)" stroke-width="3"/>
+  <circle cx="32" cy="32" r="24" fill="none" stroke="#E5B434" stroke-width="1.6" stroke-dasharray="3.2 2.2"/>
+  <circle cx="32" cy="32" r="19" fill="#0B0A08" stroke="url(#iconGold)" stroke-width="1.8"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="30" fill="url(#iconGold)">S</text>
 </svg>

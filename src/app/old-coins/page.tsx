@@ -19,15 +19,15 @@ async function OldCoinsContent() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-12">
-      <div className="rounded-3xl bg-gradient-to-r from-[#380206] via-[#5E060C] to-[#8B0A12] text-white p-8 sm:p-12 border border-[#C9A96E]/50">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFB84D] text-[#1E1B1A] text-xs font-bold uppercase tracking-wider">
+      <div className="rounded-3xl bg-gradient-to-r from-[#090807] via-[#171411] to-[#141210] text-white p-8 sm:p-12 border border-[#C9A449]/50">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5D061] text-[#141210] text-xs font-bold uppercase tracking-wider">
           <Coins className="w-3.5 h-3.5" />
           Silver Coin & Old Silver Coin Dealers
         </span>
         <h1 className="font-display text-3xl sm:text-5xl font-bold mt-3">
           Old & Antique Silver & Gold Coins Vault
         </h1>
-        <p className="mt-3 text-sm sm:text-base text-[#EFE5D8]/90 max-w-3xl leading-relaxed">
+        <p className="mt-3 text-sm sm:text-base text-[#EDE4D3]/90 max-w-3xl leading-relaxed">
           Every heritage Queen Victoria, Edward VII, George V, Kutch Kori, and British
           Sovereign coin is authenticated by our Govt Approved Valuer desk for exact
           weight, XRF silver/gold fineness, and mint provenance.
@@ -45,9 +45,9 @@ async function OldCoinsContent() {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-4">
-        <div className="lg:col-span-5 rounded-2xl bg-[#F7F1EA] border border-[#C9A96E]/50 p-7 space-y-4">
-          <div className="flex items-center gap-2 text-[#8B0A12] font-bold">
-            <ShieldCheck className="w-5 h-5 text-[#F28C1B]" />
+        <div className="lg:col-span-5 rounded-2xl bg-[#F6F1E7] border border-[#C9A449]/50 p-7 space-y-4">
+          <div className="flex items-center gap-2 text-[#141210] font-bold">
+            <ShieldCheck className="w-5 h-5 text-[#D4A017]" />
             <span>Have Old Silver Coins to Sell?</span>
           </div>
           <p className="text-sm text-[#5A524F] leading-relaxed">

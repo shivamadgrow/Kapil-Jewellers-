@@ -13,12 +13,12 @@ export function LiveRateTicker({ rates }: { rates: MetalRateEntry[] }) {
   return (
     <section
       aria-label="Live gold and silver bullion rates"
-      className="bg-[#380206] text-[#FFFDF9] border-y border-[#C9A96E]/45 overflow-hidden"
+      className="bg-[#090807] text-[#FDFBF6] border-y border-[#C9A449]/45 overflow-hidden"
     >
       <div className="max-w-7xl mx-auto flex items-center">
-        <div className="shrink-0 bg-[#8B0A12] px-4 py-2.5 flex items-center gap-2 border-r border-[#C9A96E]/40 z-10">
-          <TrendingUp className="w-4 h-4 text-[#FFB84D]" />
-          <span className="text-xs font-bold uppercase tracking-wider text-[#FFE0A3]">
+        <div className="shrink-0 bg-[#141210] px-4 py-2.5 flex items-center gap-2 border-r border-[#C9A449]/40 z-10">
+          <TrendingUp className="w-4 h-4 text-[#F5D061]" />
+          <span className="text-xs font-bold uppercase tracking-wider text-[#F7E3A1]">
             {t.liveRatesTitle}
           </span>
         </div>
@@ -28,13 +28,13 @@ export function LiveRateTicker({ rates }: { rates: MetalRateEntry[] }) {
             {doubled.map((r, idx) => (
               <div
                 key={`${r.key}-${idx}`}
-                className="flex items-center gap-2 px-6 border-r border-[#C9A96E]/20 text-xs whitespace-nowrap"
+                className="flex items-center gap-2 px-6 border-r border-[#C9A449]/20 text-xs whitespace-nowrap"
               >
-                <span className="font-semibold text-[#FFB84D]">{r.label}:</span>
+                <span className="font-semibold text-[#F5D061]">{r.label}:</span>
                 <span className="font-bold text-white">
                   ₹{r.retailRatePerGram.toLocaleString("en-IN")}/g
                 </span>
-                <span className="text-[#EFE5D8]/65">
+                <span className="text-[#EDE4D3]/65">
                   (₹{(r.retailRatePerGram * 10).toLocaleString("en-IN")}/10g)
                 </span>
               </div>

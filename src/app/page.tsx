@@ -41,8 +41,8 @@ export default function HomePage() {
   return (
     <Suspense
       fallback={
-        <div className="min-h-[70vh] flex items-center justify-center bg-[#FFFDF9]">
-          <div className="h-12 w-12 rotate-45 border-2 border-[#8B0A12] bg-[#F7F1EA] animate-pulse" />
+        <div className="min-h-[70vh] flex items-center justify-center bg-[#FDFBF6]">
+          <div className="h-12 w-12 rotate-45 border-2 border-[#141210] bg-[#F6F1E7] animate-pulse" />
         </div>
       }
     >

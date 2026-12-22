@@ -26,7 +26,7 @@ export function LeadForm({
   subtitle,
   productId,
   productName,
-  whatsappNumber = "919428111356",
+  whatsappNumber = "919725816464",
   prefilledMetal,
   prefilledPurity,
   prefilledWeight,
@@ -118,38 +118,38 @@ export function LeadForm({
         setMessage("");
       }
     } catch {
-      setErrorMsg("Network error. Please call or WhatsApp +91 94281 11356.");
+      setErrorMsg("Network error. Please call or WhatsApp 097258 16464.");
     } finally {
       setSubmitting(false);
     }
   };
 
   return (
-    <div className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 sm:p-8 shadow-sm">
+    <div className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 sm:p-8 shadow-sm">
       {title && (
-        <h3 className="font-display text-2xl font-bold text-[#8B0A12]">{title}</h3>
+        <h3 className="font-display text-2xl font-bold text-[#141210]">{title}</h3>
       )}
       {subtitle && (
         <p className="mt-1 text-sm text-[#5A524F]">{subtitle}</p>
       )}
 
       {resultMsg ? (
-        <div className="mt-5 rounded-xl bg-[#F7F1EA] border border-[#C9A96E] p-5 space-y-3">
-          <div className="flex items-center gap-2 text-[#8B0A12] font-bold">
-            <CheckCircle2 className="w-5 h-5 text-[#F28C1B]" />
+        <div className="mt-5 rounded-xl bg-[#F6F1E7] border border-[#C9A449] p-5 space-y-3">
+          <div className="flex items-center gap-2 text-[#141210] font-bold">
+            <CheckCircle2 className="w-5 h-5 text-[#D4A017]" />
             <span>Request Confirmed</span>
           </div>
-          <p className="text-sm text-[#1E1B1A]">{resultMsg}</p>
+          <p className="text-sm text-[#141210]">{resultMsg}</p>
           <a
             href={buildWhatsAppUrl(
               whatsappNumber,
-              `Namaste Kapil Jewellers! I just submitted a ${type} request (${productName || "showroom visit"}).`
+              `Namaste Suvarna Shilpi Jewellers! I just submitted a ${type} request (${productName || "showroom visit"}).`
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#8B0A12] text-white text-xs font-semibold"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#141210] text-white text-xs font-semibold"
           >
-            <MessageCircle className="w-4 h-4 text-[#FFB84D]" />
+            <MessageCircle className="w-4 h-4 text-[#F5D061]" />
             Fast-Track on WhatsApp
           </a>
         </div>
@@ -168,7 +168,7 @@ export function LeadForm({
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+              <label className="block text-xs font-semibold text-[#141210] mb-1">
                 Full Name *
               </label>
               <input
@@ -177,12 +177,12 @@ export function LeadForm({
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder="e.g., Rajeshbhai Patel"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+              <label className="block text-xs font-semibold text-[#141210] mb-1">
                 Mobile / WhatsApp Number *
               </label>
               <input
@@ -191,14 +191,14 @@ export function LeadForm({
                 value={phone}
                 onChange={(e) => setPhone(e.target.value)}
                 placeholder="+91 98XXX XXXXX"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
               />
             </div>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+              <label className="block text-xs font-semibold text-[#141210] mb-1">
                 Email (Optional)
               </label>
               <input
@@ -206,12 +206,12 @@ export function LeadForm({
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="name@example.com"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+              <label className="block text-xs font-semibold text-[#141210] mb-1">
                 City / Area
               </label>
               <input
@@ -219,7 +219,7 @@ export function LeadForm({
                 value={city}
                 onChange={(e) => setCity(e.target.value)}
                 placeholder="Navrangpura, Ahmedabad"
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
               />
             </div>
           </div>
@@ -227,7 +227,7 @@ export function LeadForm({
           {showBusinessFields && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Jewellery Firm / Business Name *
                 </label>
                 <input
@@ -236,11 +236,11 @@ export function LeadForm({
                   value={businessName}
                   onChange={(e) => setBusinessName(e.target.value)}
                   placeholder="Shree Ornaments Pvt. Ltd."
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   GSTIN Number
                 </label>
                 <input
@@ -248,17 +248,17 @@ export function LeadForm({
                   value={gstNumber}
                   onChange={(e) => setGstNumber(e.target.value.toUpperCase())}
                   placeholder="24XXXXX0000X1Z5"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm uppercase"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm uppercase"
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Wholesale Category
                 </label>
                 <select
                   value={categoryInterest}
                   onChange={(e) => setCategoryInterest(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
                 >
                   <option value="">Select category...</option>
                   <option value="18K Jewellery Wholesale">18K Jewellery Wholesale</option>
@@ -269,7 +269,7 @@ export function LeadForm({
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Estimated Quantity / Weight
                 </label>
                 <input
@@ -277,7 +277,7 @@ export function LeadForm({
                   value={quantity}
                   onChange={(e) => setQuantity(e.target.value)}
                   placeholder="e.g., 25 pieces / 250g"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
                 />
               </div>
             </div>
@@ -286,13 +286,13 @@ export function LeadForm({
           {showCustomDesignFields && (
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Preferred Metal & Purity
                 </label>
                 <select
                   value={metal}
                   onChange={(e) => setMetal(e.target.value)}
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
                 >
                   <option value="22K Yellow Gold">22K Yellow Gold</option>
                   <option value="18K Gold + Diamonds">18K Gold + Diamonds</option>
@@ -302,7 +302,7 @@ export function LeadForm({
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Approximate Budget
                 </label>
                 <input
@@ -310,15 +310,15 @@ export function LeadForm({
                   value={budget}
                   onChange={(e) => setBudget(e.target.value)}
                   placeholder="e.g., ₹1,50,000 – ₹3,00,000"
-                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                  className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
                 />
               </div>
               <div className="sm:col-span-2">
-                <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+                <label className="block text-xs font-semibold text-[#141210] mb-1">
                   Upload Reference Sketch / Photo (Optional)
                 </label>
-                <label className="flex items-center gap-3 px-4 py-3 rounded-xl border border-dashed border-[#C9A96E] bg-[#F7F1EA]/50 cursor-pointer hover:bg-[#F7F1EA] text-xs text-[#5A524F]">
-                  <Upload className="w-4 h-4 text-[#8B0A12]" />
+                <label className="flex items-center gap-3 px-4 py-3 rounded-xl border border-dashed border-[#C9A449] bg-[#F6F1E7]/50 cursor-pointer hover:bg-[#F6F1E7] text-xs text-[#5A524F]">
+                  <Upload className="w-4 h-4 text-[#141210]" />
                   <span>
                     {uploadingImg
                       ? "Optimizing image..."
@@ -339,20 +339,20 @@ export function LeadForm({
 
           {showPreferredDate && (
             <div>
-              <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+              <label className="block text-xs font-semibold text-[#141210] mb-1">
                 Preferred Showroom Visit Date
               </label>
               <input
                 type="date"
                 value={preferredDate}
                 onChange={(e) => setPreferredDate(e.target.value)}
-                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm"
+                className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm"
               />
             </div>
           )}
 
           <div>
-            <label className="block text-xs font-semibold text-[#1E1B1A] mb-1">
+            <label className="block text-xs font-semibold text-[#141210] mb-1">
               Details / Message
             </label>
             <textarea
@@ -364,7 +364,7 @@ export function LeadForm({
                   ? `Enquiry regarding ${productName}...`
                   : "Tell us your requirements, weight preference, or appointment time..."
               }
-              className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A96E]/50 bg-[#FFFDF9] text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-[#C9A449]/50 bg-[#FDFBF6] text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
             />
           </div>
 
@@ -377,7 +377,7 @@ export function LeadForm({
           <button
             type="submit"
             disabled={submitting}
-            className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#8B0A12] to-[#5E060C] text-white text-sm font-bold tracking-wide hover:from-[#9F0D16] hover:to-[#70080F] shadow-md transition-all disabled:opacity-60"
+            className="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#141210] to-[#171411] text-white text-sm font-bold tracking-wide hover:from-[#29231D] hover:to-[#1E1A15] shadow-md transition-all disabled:opacity-60"
           >
             {submitting ? "Submitting..." : "Submit Enquiry"}
           </button>

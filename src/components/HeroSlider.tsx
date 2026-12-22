@@ -39,28 +39,28 @@ export function HeroSlider({
   if (!current) return null;
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[#8B0A12] via-[#5E060C] to-[#380206] text-[#FFFDF9]">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#141210] via-[#171411] to-[#090807] text-[#FDFBF6]">
       {/* Decorative Amber Diamond Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-[#F28C1B]/20 blur-3xl"
+        className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-[#D4A017]/20 blur-3xl"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-[#FFB84D]/10 blur-3xl"
+        className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-[#F5D061]/10 blur-3xl"
       />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           {/* Copy Column */}
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-[#FFFDF9]/10 border border-[#C9A96E]/50 text-xs font-semibold tracking-wider text-[#FFE0A3]">
-              <ShieldCheck className="w-4 h-4 text-[#FFB84D]" />
+            <div className="inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-[#FDFBF6]/10 border border-[#C9A449]/50 text-xs font-semibold tracking-wider text-[#F7E3A1]">
+              <ShieldCheck className="w-4 h-4 text-[#F5D061]" />
               <span>Trusted Since {settings.trustedSinceYear}</span>
-              <span className="text-[#C9A96E]">•</span>
+              <span className="text-[#C9A449]">•</span>
               <span>{t.govtApprovedBadge}</span>
-              <span className="text-[#C9A96E]">•</span>
-              <span className="text-[#FFB84D]">{current.badge}</span>
+              <span className="text-[#C9A449]">•</span>
+              <span className="text-[#F5D061]">{current.badge}</span>
             </div>
 
             <AnimatePresence mode="wait">
@@ -75,7 +75,7 @@ export function HeroSlider({
                 <h1 className="font-display text-3xl sm:text-5xl lg:text-[54px] font-bold leading-[1.12] tracking-tight text-white">
                   {current.title}
                 </h1>
-                <p className="text-base sm:text-lg text-[#EFE5D8]/90 max-w-2xl leading-relaxed">
+                <p className="text-base sm:text-lg text-[#EDE4D3]/90 max-w-2xl leading-relaxed">
                   {current.subtitle}
                 </p>
               </motion.div>
@@ -85,7 +85,7 @@ export function HeroSlider({
             <div className="flex flex-wrap items-center gap-3 pt-2">
               <Link
                 href={current.primaryCtaHref}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#F28C1B] to-[#FFB84D] text-[#1E1B1A] text-sm font-bold shadow-lg hover:shadow-xl hover:brightness-105 transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#D4A017] to-[#F5D061] text-[#141210] text-sm font-bold shadow-lg hover:shadow-xl hover:brightness-105 transition-all"
               >
                 <Sparkles className="w-4 h-4" />
                 {current.primaryCtaLabel || t.exploreCollection}
@@ -94,7 +94,7 @@ export function HeroSlider({
 
               <Link
                 href={current.secondaryCtaHref}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#FFE0A3]/60 bg-white/10 text-white text-sm font-semibold hover:bg-white/20 transition-all"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-[#F7E3A1]/60 bg-white/10 text-white text-sm font-semibold hover:bg-white/20 transition-all"
               >
                 {current.secondaryCtaLabel || t.sellOldGold}
               </Link>
@@ -102,41 +102,41 @@ export function HeroSlider({
               <a
                 href={buildWhatsAppUrl(
                   settings.whatsapp,
-                  "Namaste Kapil Jewellers! I want to enquire about collections / live gold & silver rates."
+                  "Namaste Suvarna Shilpi Jewellers! I want to enquire about collections / live gold & silver rates."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-[#FFB84D]/50 text-[#FFE0A3] text-sm font-semibold hover:bg-[#8B0A12] transition-all"
+                className="inline-flex items-center gap-2 px-5 py-3.5 rounded-full border border-[#F5D061]/50 text-[#F7E3A1] text-sm font-semibold hover:bg-[#141210] transition-all"
               >
-                <MessageCircle className="w-4 h-4 text-[#FFB84D]" />
+                <MessageCircle className="w-4 h-4 text-[#F5D061]" />
                 {t.whatsappUs}
               </a>
             </div>
 
             {/* Trust Pillars Mini Strip */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-[#C9A96E]/25 text-xs">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-[#C9A449]/25 text-xs">
               <div>
-                <p className="font-bold text-[#FFB84D]">In-House Factory</p>
-                <p className="text-[#EFE5D8]/75">Direct Karigar Pricing</p>
+                <p className="font-bold text-[#F5D061]">In-House Factory</p>
+                <p className="text-[#EDE4D3]/75">Direct Karigar Pricing</p>
               </div>
               <div>
-                <p className="font-bold text-[#FFB84D]">Govt Approved</p>
-                <p className="text-[#EFE5D8]/75">Certified Valuation Desk</p>
+                <p className="font-bold text-[#F5D061]">Govt Approved</p>
+                <p className="text-[#EDE4D3]/75">Certified Valuation Desk</p>
               </div>
               <div>
-                <p className="font-bold text-[#FFB84D]">18K & 22K Wholesale</p>
-                <p className="text-[#EFE5D8]/75">Rings, Chains & Coins</p>
+                <p className="font-bold text-[#F5D061]">18K & 22K Wholesale</p>
+                <p className="text-[#EDE4D3]/75">Rings, Chains & Coins</p>
               </div>
               <div>
-                <p className="font-bold text-[#FFB84D]">C.G. Road Showroom</p>
-                <p className="text-[#EFE5D8]/75">{settings.hours}</p>
+                <p className="font-bold text-[#F5D061]">C.G. Road Showroom</p>
+                <p className="text-[#EDE4D3]/75">{settings.hours}</p>
               </div>
             </div>
           </div>
 
           {/* Visual Showcase Card */}
           <div className="lg:col-span-5 relative">
-            <div className="relative rounded-3xl overflow-hidden border-2 border-[#C9A96E]/55 shadow-2xl bg-[#380206] aspect-[4/3]">
+            <div className="relative rounded-3xl overflow-hidden border-2 border-[#C9A449]/55 shadow-2xl bg-[#090807] aspect-[4/3]">
               <Image
                 src={current.image}
                 alt={current.title}
@@ -145,16 +145,16 @@ export function HeroSlider({
                 sizes="(max-width: 1024px) 100vw, 42vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#380206]/80 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#090807]/80 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
                   <img
                     src="/logo-white.svg"
-                    alt="Kapil Jewellers Seal"
+                    alt="Suvarna Shilpi Jewellers Seal"
                     className="h-11 w-11 rounded-full"
                   />
                   <div>
-                    <p className="text-xs font-bold text-[#FFB84D] uppercase tracking-wider">
+                    <p className="text-xs font-bold text-[#F5D061] uppercase tracking-wider">
                       {t.factoryDirectTag}
                     </p>
                     <p className="text-xs text-white/90">
@@ -194,7 +194,7 @@ export function HeroSlider({
                   aria-label={`Go to slide ${i + 1}`}
                   onClick={() => setIndex(i)}
                   className={`h-2 rounded-full transition-all ${
-                    i === index ? "w-8 bg-[#FFB84D]" : "w-2 bg-white/35"
+                    i === index ? "w-8 bg-[#F5D061]" : "w-2 bg-white/35"
                   }`}
                 />
               ))}

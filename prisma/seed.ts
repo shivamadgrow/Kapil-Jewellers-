@@ -14,19 +14,19 @@ import { DEFAULT_METAL_RATES } from "../src/lib/pricing";
 const prisma = new PrismaClient();
 
 async function main() {
-  console.log("Seeding Kapil Jewellers database...");
+  console.log("Seeding Suvarna Shilpi Jewellers database...");
 
   // 1. Users (Admin, Staff, Wholesale Dealer)
-  const adminHash = await bcrypt.hash(process.env.ADMIN_SEED_PASSWORD || "KapilAdmin@2026", 10);
-  const staffHash = await bcrypt.hash(process.env.STAFF_SEED_PASSWORD || "KapilStaff@2026", 10);
+  const adminHash = await bcrypt.hash(process.env.ADMIN_SEED_PASSWORD || "SuvarnaAdmin@2026", 10);
+  const staffHash = await bcrypt.hash(process.env.STAFF_SEED_PASSWORD || "SuvarnaStaff@2026", 10);
   const dealerHash = await bcrypt.hash(process.env.DEALER_SEED_PASSWORD || "DealerB2B@2026", 10);
 
   await prisma.user.upsert({
-    where: { email: "admin@kapiljewellers.in" },
+    where: { email: "admin@suvarnashilpi.in" },
     update: {},
     create: {
-      email: "admin@kapiljewellers.in",
-      name: "Kapil Proprietor (Admin)",
+      email: "admin@suvarnashilpi.in",
+      name: "Suvarna Shilpi Proprietor (Admin)",
       passwordHash: adminHash,
       role: UserRole.ADMIN,
       active: true,
@@ -34,10 +34,10 @@ async function main() {
   });
 
   await prisma.user.upsert({
-    where: { email: "staff@kapiljewellers.in" },
+    where: { email: "staff@suvarnashilpi.in" },
     update: {},
     create: {
-      email: "staff@kapiljewellers.in",
+      email: "staff@suvarnashilpi.in",
       name: "Showroom Valuer & Staff",
       passwordHash: staffHash,
       role: UserRole.STAFF,
@@ -46,10 +46,10 @@ async function main() {
   });
 
   await prisma.user.upsert({
-    where: { email: "dealer@kapiljewellers.in" },
+    where: { email: "dealer@suvarnashilpi.in" },
     update: {},
     create: {
-      email: "dealer@kapiljewellers.in",
+      email: "dealer@suvarnashilpi.in",
       name: "Gujarat Bullion & Retail Partner",
       passwordHash: dealerHash,
       role: UserRole.WHOLESALE_DEALER,
@@ -84,23 +84,34 @@ async function main() {
   // 3. Site Settings
   await prisma.siteSettings.upsert({
     where: { id: "default" },
-    update: {},
+    update: {
+      brandName: "Suvarna Shilpi Jewellers",
+      phone: "097258 16464",
+      whatsapp: "919725816464",
+      email: "info@suvarnashilpi.in",
+      address:
+        "Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura, Ahmedabad, Gujarat 380009",
+      googleMapsEmbedUrl:
+        "https://www.google.com/maps?q=Suvarna+Shilpi+Jewellers+Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009&output=embed",
+      googleBusinessUrl:
+        "https://maps.google.com/?q=Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009",
+    },
     create: {
       id: "default",
-      brandName: "Kapil Jewellers",
+      brandName: "Suvarna Shilpi Jewellers",
       tagline: "A Govt Approved Valuer",
       trustedSinceYear: "1998",
       govtValuerLicenceNo: "",
-      phone: "+91 94281 11356",
-      whatsapp: "919428111356",
-      email: "info@kapiljewellers.in",
+      phone: "097258 16464",
+      whatsapp: "919725816464",
+      email: "info@suvarnashilpi.in",
       address:
-        "Swastik, Bhagwati Chambers, Chimanlal Girdharlal Road, Cross Road, Navrangpura, Ahmedabad, Gujarat 380009",
+        "Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura, Ahmedabad, Gujarat 380009",
       hours: "Open Daily: 10:30 AM – 8:30 PM",
       googleMapsEmbedUrl:
-        "https://www.google.com/maps?q=Swastik+Bhagwati+Chambers+CG+Road+Navrangpura+Ahmedabad+380009&output=embed",
+        "https://www.google.com/maps?q=Suvarna+Shilpi+Jewellers+Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009&output=embed",
       googleBusinessUrl:
-        "https://maps.google.com/?q=Swastik+Bhagwati+Chambers+CG+Road+Navrangpura+Ahmedabad+380009",
+        "https://maps.google.com/?q=Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009",
       announcementText:
         "Factory-to-Customer Pricing from Our In-House Workshop • Govt Approved Gold & Silver Valuation Daily till 8:30 PM",
       announcementActive: true,
@@ -197,9 +208,9 @@ async function main() {
         isBestseller: Boolean(p.isBestseller),
         coinYear: p.coinYear ?? null,
         coinCondition: p.coinCondition ?? null,
-        seoTitle: `${p.name} (${p.purity}) | Kapil Jewellers Ahmedabad`,
-        seoDescription: `${p.shortDescription} Shop at Kapil Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer & in-house manufacturer.`,
-        altText: `${p.name} in ${p.purity} ${p.metal.toLowerCase()} — Kapil Jewellers Ahmedabad`,
+        seoTitle: `${p.name} (${p.purity}) | Suvarna Shilpi Jewellers Ahmedabad`,
+        seoDescription: `${p.shortDescription} Shop at Suvarna Shilpi Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer & in-house manufacturer.`,
+        altText: `${p.name} in ${p.purity} ${p.metal.toLowerCase()} — Suvarna Shilpi Jewellers Ahmedabad`,
       },
       create: {
         sku: p.sku,
@@ -230,9 +241,9 @@ async function main() {
         isBestseller: Boolean(p.isBestseller),
         coinYear: p.coinYear ?? null,
         coinCondition: p.coinCondition ?? null,
-        seoTitle: `${p.name} (${p.purity}) | Kapil Jewellers Ahmedabad`,
-        seoDescription: `${p.shortDescription} Shop at Kapil Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer & in-house manufacturer.`,
-        altText: `${p.name} in ${p.purity} ${p.metal.toLowerCase()} — Kapil Jewellers Ahmedabad`,
+        seoTitle: `${p.name} (${p.purity}) | Suvarna Shilpi Jewellers Ahmedabad`,
+        seoDescription: `${p.shortDescription} Shop at Suvarna Shilpi Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer & in-house manufacturer.`,
+        altText: `${p.name} in ${p.purity} ${p.metal.toLowerCase()} — Suvarna Shilpi Jewellers Ahmedabad`,
       },
     });
   }

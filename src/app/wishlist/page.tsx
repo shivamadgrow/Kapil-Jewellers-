@@ -28,8 +28,8 @@ export default function WishlistPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 space-y-8">
       <div className="flex items-center gap-3">
-        <Heart className="w-7 h-7 text-[#8B0A12] fill-[#8B0A12]" />
-        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#1E1B1A]">
+        <Heart className="w-7 h-7 text-[#141210] fill-[#141210]" />
+        <h1 className="font-display text-3xl sm:text-4xl font-bold text-[#141210]">
           Your Saved Wishlist ({saved.length})
         </h1>
       </div>
@@ -37,8 +37,8 @@ export default function WishlistPage() {
       {loading ? (
         <p className="text-sm text-[#5A524F]">Loading your saved designs...</p>
       ) : saved.length === 0 ? (
-        <div className="rounded-2xl bg-white border border-[#C9A96E]/45 p-12 text-center space-y-4">
-          <p className="font-display text-2xl font-bold text-[#8B0A12]">
+        <div className="rounded-2xl bg-white border border-[#C9A449]/45 p-12 text-center space-y-4">
+          <p className="font-display text-2xl font-bold text-[#141210]">
             Your wishlist is empty
           </p>
           <p className="text-sm text-[#5A524F]">
@@ -46,9 +46,9 @@ export default function WishlistPage() {
           </p>
           <Link
             href="/collections"
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#8B0A12] text-white text-sm font-bold"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#141210] text-white text-sm font-bold"
           >
-            Browse Collections <ArrowRight className="w-4 h-4 text-[#FFB84D]" />
+            Browse Collections <ArrowRight className="w-4 h-4 text-[#F5D061]" />
           </Link>
         </div>
       ) : (

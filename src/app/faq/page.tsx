@@ -3,12 +3,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Frequently Asked Questions (FAQs)",
   description:
-    "Answers about Kapil Jewellers Ahmedabad: Govt Approved Valuation, selling old gold & old silver coins, factory-direct making charges, and 18K wholesale orders.",
+    "Answers about Suvarna Shilpi Jewellers Ahmedabad: Govt Approved Valuation, selling old gold & old silver coins, factory-direct making charges, and 18K wholesale orders.",
 };
 
 const FAQS = [
   {
-    q: "Why does Kapil Jewellers offer lower making charges than other Navrangpura showrooms?",
+    q: "Why does Suvarna Shilpi Jewellers offer lower making charges than other Navrangpura showrooms?",
     a: "We have our own in-house manufacturing and handcraft division in Ahmedabad. Because chains, rings, antique pieces, and diamond mounts are produced directly in our workshop without third-party wholesaler markups, you receive factory-to-customer pricing.",
   },
   {
@@ -29,7 +29,7 @@ const FAQS = [
   },
   {
     q: "What are your Navrangpura showroom hours?",
-    a: "Our showroom at Swastik, Bhagwati Chambers, C.G. Road, Navrangpura, Ahmedabad 380009 is open daily till 8:30 PM. Call or WhatsApp +91 94281 11356.",
+    a: "Our showroom at Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura, Ahmedabad 380009 is open daily till 8:30 PM. Call or WhatsApp 097258 16464.",
   },
 ];
 
@@ -46,8 +46,8 @@ export default function FaqPage() {
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 py-12 space-y-8">
-      <div className="rounded-3xl bg-gradient-to-r from-[#5E060C] to-[#8B0A12] text-white p-8 sm:p-10 border border-[#C9A96E]/50">
-        <p className="text-xs font-bold uppercase tracking-widest text-[#FFB84D]">
+      <div className="rounded-3xl bg-gradient-to-r from-[#171411] to-[#141210] text-white p-8 sm:p-10 border border-[#C9A449]/50">
+        <p className="text-xs font-bold uppercase tracking-widest text-[#F5D061]">
           Helpful Answers
         </p>
         <h1 className="font-display text-3xl sm:text-4xl font-bold mt-2">
@@ -60,9 +60,9 @@ export default function FaqPage() {
           <details
             key={f.q}
             open
-            className="rounded-2xl bg-white border border-[#C9A96E]/45 p-6 shadow-xs"
+            className="rounded-2xl bg-white border border-[#C9A449]/45 p-6 shadow-xs"
           >
-            <summary className="font-display text-lg font-bold text-[#8B0A12] cursor-pointer">
+            <summary className="font-display text-lg font-bold text-[#141210] cursor-pointer">
               {f.q}
             </summary>
             <p className="mt-2.5 text-sm text-[#5A524F] leading-relaxed">{f.a}</p>

@@ -5,15 +5,15 @@ import { getGalleryItems } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Showroom & Workshop Gallery",
   description:
-    "Explore Kapil Jewellers' Navrangpura showroom, in-house manufacturing unit, diamond micro-setting studio, and antique silver coin collection.",
+    "Explore Suvarna Shilpi Jewellers' Navrangpura showroom, in-house manufacturing unit, diamond micro-setting studio, and antique silver coin collection.",
 };
 
 async function GalleryContent() {
   const items = await getGalleryItems();
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-10">
-      <div className="rounded-3xl bg-gradient-to-r from-[#5E060C] to-[#8B0A12] text-white p-8 sm:p-12 border border-[#C9A96E]/50">
-        <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#FFB84D]">
+      <div className="rounded-3xl bg-gradient-to-r from-[#171411] to-[#141210] text-white p-8 sm:p-12 border border-[#C9A449]/50">
+        <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#F5D061]">
           Behind The Craft
         </p>
         <h1 className="font-display text-3xl sm:text-5xl font-bold mt-2">
@@ -25,7 +25,7 @@ async function GalleryContent() {
         {items.map((item, idx) => (
           <figure
             key={`${item.title}-${idx}`}
-            className="rounded-2xl bg-white border border-[#C9A96E]/45 overflow-hidden shadow-xs"
+            className="rounded-2xl bg-white border border-[#C9A449]/45 overflow-hidden shadow-xs"
           >
             <img
               src={item.imageUrl}
@@ -34,10 +34,10 @@ async function GalleryContent() {
               className="w-full aspect-[4/3] object-cover"
             />
             <figcaption className="p-4 space-y-1">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#F28C1B]">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#D4A017]">
                 {item.category}
               </span>
-              <h2 className="font-display text-lg font-bold text-[#8B0A12]">
+              <h2 className="font-display text-lg font-bold text-[#141210]">
                 {item.title}
               </h2>
               {item.caption && (

@@ -97,13 +97,13 @@ export function CatalogBrowser({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
       {/* Header Banner */}
-      <div className="rounded-3xl bg-gradient-to-r from-[#5E060C] to-[#8B0A12] text-white p-7 sm:p-10 mb-8 border border-[#C9A96E]/40">
-        <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#FFB84D]">
-          Kapil Jewellers • In-House Manufactured & Certified
+      <div className="rounded-3xl bg-gradient-to-r from-[#171411] to-[#141210] text-white p-7 sm:p-10 mb-8 border border-[#C9A449]/40">
+        <p className="text-xs font-bold uppercase tracking-[0.22em] text-[#F5D061]">
+          Suvarna Shilpi Jewellers • In-House Manufactured & Certified
         </p>
         <h1 className="font-display text-3xl sm:text-4xl font-bold mt-1">{title}</h1>
         {subtitle && (
-          <p className="mt-2 text-sm sm:text-base text-[#EFE5D8]/90 max-w-3xl">
+          <p className="mt-2 text-sm sm:text-base text-[#EDE4D3]/90 max-w-3xl">
             {subtitle}
           </p>
         )}
@@ -112,13 +112,13 @@ export function CatalogBrowser({
       {/* Search + Sort Bar */}
       <div className="flex flex-col md:flex-row gap-3 mb-6">
         <div className="relative flex-1">
-          <Search className="w-4 h-4 text-[#8B0A12] absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <Search className="w-4 h-4 text-[#141210] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="search"
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search by design, SKU, purity (22K, 18K), or style..."
-            className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-[#C9A96E]/60 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#8B0A12]/25"
+            className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-[#C9A449]/60 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-[#141210]/25"
           />
         </div>
 
@@ -126,7 +126,7 @@ export function CatalogBrowser({
           <button
             type="button"
             onClick={() => setFiltersOpen((v) => !v)}
-            className="lg:hidden inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-[#8B0A12] text-[#8B0A12] text-sm font-semibold bg-white"
+            className="lg:hidden inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-[#141210] text-[#141210] text-sm font-semibold bg-white"
           >
             <SlidersHorizontal className="w-4 h-4" /> Filters
           </button>
@@ -135,7 +135,7 @@ export function CatalogBrowser({
             value={sort}
             onChange={(e) => setSort(e.target.value)}
             aria-label="Sort products"
-            className="px-4 py-2.5 rounded-xl border border-[#C9A96E]/60 bg-white text-sm font-medium"
+            className="px-4 py-2.5 rounded-xl border border-[#C9A449]/60 bg-white text-sm font-medium"
           >
             <option value="featured">Sort: Featured</option>
             <option value="newest">Sort: New Arrivals</option>
@@ -150,16 +150,16 @@ export function CatalogBrowser({
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
         {/* Filter Sidebar */}
         <aside
-          className={`lg:col-span-3 space-y-5 rounded-2xl bg-white border border-[#C9A96E]/40 p-5 h-fit ${
+          className={`lg:col-span-3 space-y-5 rounded-2xl bg-white border border-[#C9A449]/40 p-5 h-fit ${
             filtersOpen ? "block" : "hidden lg:block"
           }`}
         >
-          <div className="flex items-center justify-between border-b border-[#F7F1EA] pb-3">
-            <h2 className="font-display text-lg font-bold text-[#8B0A12]">Filters</h2>
+          <div className="flex items-center justify-between border-b border-[#F6F1E7] pb-3">
+            <h2 className="font-display text-lg font-bold text-[#141210]">Filters</h2>
             <button
               type="button"
               onClick={clearAll}
-              className="text-xs font-semibold text-[#8B0A12] hover:underline inline-flex items-center gap-1"
+              className="text-xs font-semibold text-[#141210] hover:underline inline-flex items-center gap-1"
             >
               <X className="w-3.5 h-3.5" /> Reset
             </button>
@@ -173,7 +173,7 @@ export function CatalogBrowser({
               <select
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
-                className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+                className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
               >
                 <option value="">All Categories</option>
                 {categories.map((c) => (
@@ -192,7 +192,7 @@ export function CatalogBrowser({
             <select
               value={metal}
               onChange={(e) => setMetal(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+              className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
             >
               <option value="">All Metals</option>
               <option value="GOLD">Gold</option>
@@ -208,7 +208,7 @@ export function CatalogBrowser({
             <select
               value={purity}
               onChange={(e) => setPurity(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+              className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
             >
               <option value="">All Purities</option>
               <option value="24K">24K (999 Gold)</option>
@@ -228,7 +228,7 @@ export function CatalogBrowser({
             <select
               value={style}
               onChange={(e) => setStyle(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+              className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
             >
               <option value="">All Styles</option>
               <option value="HANDCRAFTED">Handcrafted</option>
@@ -247,7 +247,7 @@ export function CatalogBrowser({
             <select
               value={gender}
               onChange={(e) => setGender(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+              className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
             >
               <option value="">All</option>
               <option value="WOMEN">Women</option>
@@ -264,7 +264,7 @@ export function CatalogBrowser({
             <select
               value={occasion}
               onChange={(e) => setOccasion(e.target.value)}
-              className="w-full px-3 py-2 rounded-lg border border-[#C9A96E]/50 text-sm bg-[#FFFDF9]"
+              className="w-full px-3 py-2 rounded-lg border border-[#C9A449]/50 text-sm bg-[#FDFBF6]"
             >
               <option value="">All Occasions</option>
               <option value="Wedding">Wedding / Bridal</option>
@@ -289,7 +289,7 @@ export function CatalogBrowser({
                 value={maxPrice}
                 onChange={(e) => setMaxPrice(e.target.value)}
                 placeholder="e.g. 150000"
-                className="w-full px-2.5 py-2 rounded-lg border border-[#C9A96E]/50 text-xs bg-[#FFFDF9]"
+                className="w-full px-2.5 py-2 rounded-lg border border-[#C9A449]/50 text-xs bg-[#FDFBF6]"
               />
             </div>
             <div>
@@ -301,7 +301,7 @@ export function CatalogBrowser({
                 value={maxWeight}
                 onChange={(e) => setMaxWeight(e.target.value)}
                 placeholder="e.g. 30"
-                className="w-full px-2.5 py-2 rounded-lg border border-[#C9A96E]/50 text-xs bg-[#FFFDF9]"
+                className="w-full px-2.5 py-2 rounded-lg border border-[#C9A449]/50 text-xs bg-[#FDFBF6]"
               />
             </div>
           </div>
@@ -311,13 +311,13 @@ export function CatalogBrowser({
         <div className="lg:col-span-9">
           <div className="mb-4 flex items-center justify-between text-xs text-[#5A524F]">
             <span>
-              Showing <strong className="text-[#8B0A12]">{filtered.length}</strong> designs
+              Showing <strong className="text-[#141210]">{filtered.length}</strong> designs
             </span>
           </div>
 
           {filtered.length === 0 ? (
-            <div className="rounded-2xl bg-white border border-[#C9A96E]/40 p-12 text-center space-y-3">
-              <p className="font-display text-xl font-bold text-[#8B0A12]">
+            <div className="rounded-2xl bg-white border border-[#C9A449]/40 p-12 text-center space-y-3">
+              <p className="font-display text-xl font-bold text-[#141210]">
                 No matching designs found
               </p>
               <p className="text-sm text-[#5A524F]">
@@ -326,7 +326,7 @@ export function CatalogBrowser({
               <button
                 type="button"
                 onClick={clearAll}
-                className="px-5 py-2 rounded-full bg-[#8B0A12] text-white text-xs font-bold"
+                className="px-5 py-2 rounded-full bg-[#141210] text-white text-xs font-bold"
               >
                 Reset All Filters
               </button>

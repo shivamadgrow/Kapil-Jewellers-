@@ -7,9 +7,12 @@ const SRC_DIR = path.join(process.cwd(), "assets", "studio-sources");
 const OUT_DIR = path.join(process.cwd(), "public", "products");
 
 const SOURCES = {
-  heroBridal: path.join(SRC_DIR, "src_hero_bridal_1797589319789.jpg"),
-  heroDiamond: path.join(SRC_DIR, "src_hero_diamond_1797589322813.jpg"),
-  heroCoins: path.join(SRC_DIR, "src_hero_coins_v2_1797589344078.jpg"),
+  heroBridal: path.join(SRC_DIR, "hero_obsidian_bridal.jpg"),
+  heroDiamond: path.join(SRC_DIR, "hero_obsidian_diamond.jpg"),
+  heroCoins: path.join(SRC_DIR, "hero_obsidian_coins.jpg"),
+  heroBridalVelvet: path.join(SRC_DIR, "src_hero_bridal_1797589319789.jpg"),
+  heroDiamondVelvet: path.join(SRC_DIR, "src_hero_diamond_1797589322813.jpg"),
+  heroCoinsVelvet: path.join(SRC_DIR, "src_hero_coins_v2_1797589344078.jpg"),
   heroCoinsAlt: path.join(SRC_DIR, "src_hero_coins_1797589324945.jpg"),
   goldNecklace1: path.join(SRC_DIR, "src_gold_necklace_v2_1797589332918.jpg"),
   goldNecklace2: path.join(SRC_DIR, "src_gold_necklace_1797589319559.jpg"),
@@ -40,7 +43,7 @@ function getSpecForProduct(
 
   if (motif === "bridal") {
     return {
-      src: alt ? SOURCES.heroBridal : SOURCES.bridalPolki,
+      src: alt ? SOURCES.heroBridalVelvet : SOURCES.bridalPolki,
       extract: alt ? { left: 260, top: 80, width: 760, height: 640 } : undefined,
       macro: alt
         ? { left: 420, top: 150, width: 460, height: 460 }
@@ -72,7 +75,7 @@ function getSpecForProduct(
 
   if (motif === "diamond-necklace" || motif === "wholesale-diamond") {
     return {
-      src: alt ? SOURCES.heroDiamond : SOURCES.diamondNecklace,
+      src: alt ? SOURCES.heroDiamondVelvet : SOURCES.diamondNecklace,
       extract: alt ? { left: 40, top: 40, width: 820, height: 640 } : undefined,
       macro: alt
         ? { left: 330, top: 150, width: 420, height: 420 }
@@ -90,7 +93,7 @@ function getSpecForProduct(
       };
     }
     return {
-      src: alt ? SOURCES.heroBridal : SOURCES.bridalPolki,
+      src: alt ? SOURCES.heroBridalVelvet : SOURCES.bridalPolki,
       extract: alt
         ? { left: 90, top: 170, width: 250, height: 270 }
         : { left: 95, top: 590, width: 260, height: 290 },
@@ -118,7 +121,7 @@ function getSpecForProduct(
     }
     if (style === "ANTIQUE" || style === "TEMPLE" || motif === "kada") {
       return {
-        src: alt ? SOURCES.heroBridal : SOURCES.goldBangles,
+        src: alt ? SOURCES.heroBridalVelvet : SOURCES.goldBangles,
         extract: alt ? { left: 840, top: 90, width: 440, height: 260 } : undefined,
         macro: alt
           ? { left: 220, top: 45, width: 280, height: 180 }
@@ -143,7 +146,7 @@ function getSpecForProduct(
 
   if (motif === "diamond-ring" || motif === "ring" || motif === "mens-ring" || motif === "couple-rings" || motif === "wholesale-rings") {
     return {
-      src: alt ? SOURCES.heroDiamond : SOURCES.solitaireRing,
+      src: alt ? SOURCES.heroDiamondVelvet : SOURCES.solitaireRing,
       extract: alt ? { left: 360, top: 165, width: 390, height: 420 } : undefined,
       macro: alt
         ? { left: 420, top: 190, width: 260, height: 260 }
@@ -161,7 +164,7 @@ function getSpecForProduct(
       };
     }
     return {
-      src: SOURCES.heroDiamond,
+      src: SOURCES.heroDiamondVelvet,
       extract: { left: 670, top: 250, width: 640, height: 490 },
       macro: { left: 740, top: 340, width: 420, height: 390 },
     };
@@ -176,7 +179,7 @@ function getSpecForProduct(
 
   if (motif === "gold-coin" || motif === "old-gold-coin") {
     return {
-      src: alt ? SOURCES.heroCoinsAlt : SOURCES.heroCoins,
+      src: alt ? SOURCES.heroCoinsAlt : SOURCES.heroCoinsVelvet,
       extract: alt
         ? { left: 360, top: 100, width: 480, height: 480 }
         : { left: 690, top: 340, width: 540, height: 385 },
@@ -196,7 +199,7 @@ function getSpecForProduct(
 
   if (motif === "silver-coin" || motif === "old-coin" || motif === "wholesale-coins") {
     return {
-      src: alt ? SOURCES.heroCoinsAlt : SOURCES.heroCoins,
+      src: alt ? SOURCES.heroCoinsAlt : SOURCES.heroCoinsVelvet,
       extract: alt
         ? { left: 710, top: 250, width: 590, height: 470 }
         : { left: 800, top: 90, width: 520, height: 385 },
@@ -208,7 +211,7 @@ function getSpecForProduct(
 
   if (motif === "silver-bar") {
     return {
-      src: SOURCES.heroCoins,
+      src: SOURCES.heroCoinsVelvet,
       extract: { left: 430, top: 170, width: 460, height: 380 },
       macro: { left: 520, top: 185, width: 320, height: 280 },
     };
@@ -225,7 +228,7 @@ function getSpecForProduct(
 
   if (motif === "tikka") {
     return {
-      src: SOURCES.heroBridal,
+      src: SOURCES.heroBridalVelvet,
       extract: { left: 575, top: 95, width: 250, height: 250 },
       macro: { left: 595, top: 140, width: 200, height: 200 },
     };
@@ -299,11 +302,11 @@ async function main() {
     "cat-silver.webp": { src: SOURCES.silverPayal },
     "cat-diamond.webp": { src: SOURCES.diamondNecklace },
     "cat-gold-coins.webp": {
-      src: SOURCES.heroCoins,
+      src: SOURCES.heroCoinsVelvet,
       extract: { left: 690, top: 340, width: 540, height: 385 },
     },
     "cat-silver-coins.webp": {
-      src: SOURCES.heroCoins,
+      src: SOURCES.heroCoinsVelvet,
       extract: { left: 800, top: 90, width: 520, height: 385 },
     },
     "cat-antique.webp": { src: SOURCES.templeHaram },
@@ -311,12 +314,12 @@ async function main() {
     "cat-rings.webp": { src: SOURCES.solitaireRing },
     "cat-bridal.webp": { src: SOURCES.bridalPolki },
     "cat-mens.webp": {
-      src: SOURCES.heroBridal,
+      src: SOURCES.heroBridalVelvet,
       extract: { left: 840, top: 90, width: 440, height: 260 },
     },
     "cat-kids.webp": { src: SOURCES.goldBangles },
     "cat-wholesale.webp": {
-      src: SOURCES.heroBridal,
+      src: SOURCES.heroBridalVelvet,
       extract: { left: 260, top: 80, width: 760, height: 640 },
     },
   };

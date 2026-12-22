@@ -81,18 +81,18 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
       {showLoader && (
         <div
           aria-hidden="true"
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#5E060C]/95 backdrop-blur-sm transition-opacity duration-500"
+          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#171411]/95 backdrop-blur-sm transition-opacity duration-500"
         >
           <div className="relative flex h-24 w-24 items-center justify-center">
-            <div className="h-16 w-16 rotate-45 rounded-lg border-2 border-[#FFB84D] bg-[#8B0A12] shadow-[0_0_40px_rgba(242,140,27,0.45)] animate-pulse" />
+            <div className="h-16 w-16 rotate-45 rounded-lg border-2 border-[#F5D061] bg-[#141210] shadow-[0_0_40px_rgba(212,160,23,0.45)] animate-pulse" />
             <img
               src="/logo.svg"
               alt=""
               className="absolute h-16 w-16 rounded-full shadow-lg"
             />
           </div>
-          <p className="mt-4 font-display text-sm tracking-[0.28em] text-[#FFE0A3] uppercase">
-            Kapil Jewellers
+          <p className="mt-4 font-display text-sm tracking-[0.28em] text-[#F7E3A1] uppercase">
+            Suvarna Shilpi Jewellers
           </p>
         </div>
       )}

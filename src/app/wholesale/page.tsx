@@ -7,7 +7,7 @@ import { getSessionUser } from "@/lib/auth";
 export const metadata: Metadata = {
   title: "Wholesale B2B Jewellery, Chains, Rings & Coins | Ahmedabad",
   description:
-    "Partner with Kapil Jewellers — 18K jewellery wholesalers, ring wholesalers, chain manufacturers, designer diamond wholesalers, and gold & silver coin wholesalers in Ahmedabad.",
+    "Partner with Suvarna Shilpi Jewellers — 18K jewellery wholesalers, ring wholesalers, chain manufacturers, designer diamond wholesalers, and gold & silver coin wholesalers in Ahmedabad.",
 };
 
 async function WholesaleContent() {

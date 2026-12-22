@@ -7,7 +7,7 @@ import { getSessionUser } from "@/lib/auth";
 export const metadata: Metadata = {
   title: "Collections & Showroom Catalogue",
   description:
-    "Browse 110+ BIS hallmarked 22K & 18K gold, certified IGI diamond, antique Kundan, silver payal, gold/silver coins & B2B wholesale lots at Kapil Jewellers Ahmedabad.",
+    "Browse 110+ BIS hallmarked 22K & 18K gold, certified IGI diamond, antique Kundan, silver payal, gold/silver coins & B2B wholesale lots at Suvarna Shilpi Jewellers Ahmedabad.",
 };
 
 async function CollectionsContent({

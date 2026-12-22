@@ -1,6 +1,6 @@
-# Kapil Jewellers — A Govt Approved Valuer
+# Suvarna Shilpi Jewellers — A Govt Approved Valuer
 
-Production-ready retail, B2B wholesale, and old gold/silver buyback jewellery platform built for **Kapil Jewellers** (Swastik, Bhagwati Chambers, Chimanlal Girdharlal Road, Cross Road, Navrangpura, Ahmedabad, Gujarat 380009).
+Production-ready retail, B2B wholesale, and old gold/silver buyback jewellery platform built for **Suvarna Shilpi Jewellers** (Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura, Ahmedabad, Gujarat 380009).
 
 ## Tech Stack
 - **Framework**: Next.js 16 (App Router, TypeScript, Tailwind CSS v4)
@@ -42,9 +42,9 @@ Production-ready retail, B2B wholesale, and old gold/silver buyback jewellery pl
 
 | Role | Email | Default Password | Portal |
 | :--- | :--- | :--- | :--- |
-| **Admin** | `admin@kapiljewellers.in` | `KapilAdmin@2026` | `/admin` |
-| **Staff** | `staff@kapiljewellers.in` | `KapilStaff@2026` | `/admin` |
-| **Wholesale Dealer** | `dealer@kapiljewellers.in` | `DealerB2B@2026` | `/wholesale` |
+| **Admin** | `admin@suvarnashilpi.in` | `SuvarnaAdmin@2026` | `/admin` |
+| **Staff** | `staff@suvarnashilpi.in` | `SuvarnaStaff@2026` | `/admin` |
+| **Wholesale Dealer** | `dealer@suvarnashilpi.in` | `DealerB2B@2026` | `/wholesale` |
 
 ---
 
@@ -86,6 +86,6 @@ Production-ready retail, B2B wholesale, and old gold/silver buyback jewellery pl
    npx prisma db push
    npm run db:seed
    npm run build
-   pm2 start npm --name "kapil-jewellers" -- start
+   pm2 start npm --name "suvarna-shilpi" -- start
    ```
 4. Proxy port `3000` behind Nginx with Let's Encrypt SSL.

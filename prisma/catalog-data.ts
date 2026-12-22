@@ -43,9 +43,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "gold-jewellery",
     description:
       "BIS Hallmarked 22K & 18K gold necklaces, mangalsutras, bangles, jhumkas, and daily-wear ornaments crafted in our own Ahmedabad workshop at factory-to-customer pricing.",
-    seoTitle: "22K & 18K Gold Jewellery Showroom in Navrangpura, Ahmedabad | Kapil Jewellers",
+    seoTitle: "22K & 18K Gold Jewellery Showroom in Navrangpura, Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Explore BIS hallmarked 22K & 18K gold jewellery at Kapil Jewellers, C.G. Road, Navrangpura, Ahmedabad. Direct in-house manufacturing prices & Govt Approved Valuer trust.",
+      "Explore BIS hallmarked 22K & 18K gold jewellery at Suvarna Shilpi Jewellers, C.G. Road, Navrangpura, Ahmedabad. Direct in-house manufacturing prices & Govt Approved Valuer trust.",
     image: "/products/cat-gold.webp",
     sortOrder: 1,
     featured: true,
@@ -55,7 +55,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "silver-jewellery",
     description:
       "925 Sterling silver payals, chains, kadas, 999 pure silver idols, pooja thalis, and ceremonial silver gifts.",
-    seoTitle: "Silver Jewellery, Payal & Pooja Idols Dealer in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Silver Jewellery, Payal & Pooja Idols Dealer in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Shop 925 sterling silver jewellery, handcrafted payal, silver idols & pooja articles in Navrangpura, Ahmedabad.",
     image: "/products/cat-silver.webp",
@@ -67,9 +67,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "diamond-jewellery",
     description:
       "IGI-certified VVS-EF designer diamond rings, solitaires, necklaces, earrings, and 18K bridal diamond sets crafted by our master setters.",
-    seoTitle: "Diamond Jewellery Showroom & Wholesalers in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Diamond Jewellery Showroom & Wholesalers in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Certified natural diamond rings, solitaires, mangalsutras & designer diamond sets from Kapil Jewellers — 18K diamond jewellery wholesalers & manufacturers in Ahmedabad.",
+      "Certified natural diamond rings, solitaires, mangalsutras & designer diamond sets from Suvarna Shilpi Jewellers — 18K diamond jewellery wholesalers & manufacturers in Ahmedabad.",
     image: "/products/cat-diamond.webp",
     sortOrder: 3,
     featured: true,
@@ -79,9 +79,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "gold-coins",
     description:
       "24K 999.9 purity tamper-proof gold coins and bullion bars for auspicious gifting, Dhanteras, weddings, and wholesale bullion supply.",
-    seoTitle: "24K Gold Coin Wholesaler & Retailer in Ahmedabad | Kapil Jewellers",
+    seoTitle: "24K Gold Coin Wholesaler & Retailer in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Buy certified 24K 999 purity gold coins & bullion bars in Ahmedabad at transparent live bullion rates from Kapil Jewellers.",
+      "Buy certified 24K 999 purity gold coins & bullion bars in Ahmedabad at transparent live bullion rates from Suvarna Shilpi Jewellers.",
     image: "/products/cat-gold-coins.webp",
     sortOrder: 4,
     featured: true,
@@ -91,7 +91,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "silver-coins",
     description:
       "Trusted silver coin dealers and old silver coin dealers in Ahmedabad — pure 999 silver coins, bullion bars, and rare Victoria/George V/Edward VII antique coins.",
-    seoTitle: "Silver Coin Dealers & Old Silver Coin Dealers in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Silver Coin Dealers & Old Silver Coin Dealers in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Leading silver coin dealer & old silver coin buyer/seller in Navrangpura, Ahmedabad. Buy 999 silver coins or rare British-India & princely state coins.",
     image: "/products/cat-silver-coins.webp",
@@ -103,9 +103,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "antique-jewellery",
     description:
       "Heirloom temple nakshi necklaces, Jadau Kundan, Polki chokers, and heritage handcrafted ornaments straight from our Navrangpura craft division.",
-    seoTitle: "Antique & Handcrafted Heritage Jewellery Showroom Ahmedabad | Kapil Jewellers",
+    seoTitle: "Antique & Handcrafted Heritage Jewellery Showroom Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Discover royal antique gold, temple nakshi, Kundan & Polki handcrafted jewellery at Kapil Jewellers Navrangpura showroom.",
+      "Discover royal antique gold, temple nakshi, Kundan & Polki handcrafted jewellery at Suvarna Shilpi Jewellers Navrangpura showroom.",
     image: "/products/cat-antique.webp",
     sortOrder: 6,
     featured: true,
@@ -115,7 +115,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "chains",
     description:
       "In-house manufactured rope, box, Italian, hollow, curb, and Nawabi gold & silver chains built for durability and zero middleman markup.",
-    seoTitle: "Gold & Silver Jewellery Chain Manufacturers in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Gold & Silver Jewellery Chain Manufacturers in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Direct jewellery chain manufacturers in Ahmedabad offering 22K & 18K rope, box, Italian & hollow gold chains at factory-direct making charges.",
     image: "/products/cat-chains.webp",
@@ -127,7 +127,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "rings",
     description:
       "Classic bands, cocktail rings, couple rings, solitaire engagement rings, and wholesale ring lots crafted in 22K, 18K, and certified diamond.",
-    seoTitle: "Gold & Diamond Rings Showroom & Wholesalers Ahmedabad | Kapil Jewellers",
+    seoTitle: "Gold & Diamond Rings Showroom & Wholesalers Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Shop men's, women's & couple rings in 22K gold and 18K diamond, plus B2B wholesale ring assortments in Ahmedabad.",
     image: "/products/cat-rings.webp",
@@ -139,7 +139,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "bridal",
     description:
       "Regal Gujarati & Rajasthani bridal chokers, Rani Haars, Polki sets, dulhan bangles, and wedding mangalsutras.",
-    seoTitle: "Bridal Gold & Diamond Jewellery Sets Ahmedabad | Kapil Jewellers",
+    seoTitle: "Bridal Gold & Diamond Jewellery Sets Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Curated bridal chokers, Rani Haar, Kundan-Polki & diamond bridal sets crafted in-house for weddings in Gujarat.",
     image: "/products/cat-bridal.webp",
@@ -151,9 +151,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "mens-jewellery",
     description:
       "Bold 22K & 18K men's kadas, heavy Nawabi chains, signet rings, diamond studs, and Rudraksha-gold bracelets.",
-    seoTitle: "Men's Gold Kada, Chains & Diamond Rings Ahmedabad | Kapil Jewellers",
+    seoTitle: "Men's Gold Kada, Chains & Diamond Rings Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Explore handcrafted men's gold kadas, chains, bracelets & rings at Kapil Jewellers Navrangpura.",
+      "Explore handcrafted men's gold kadas, chains, bracelets & rings at Suvarna Shilpi Jewellers Navrangpura.",
     image: "/products/cat-mens.webp",
     sortOrder: 10,
     featured: false,
@@ -163,7 +163,7 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "kids-jewellery",
     description:
       "Safe rounded-edge baby nazariya bangles, delicate silver payals, tiny gold studs, and auspicious baby gifting sets.",
-    seoTitle: "Kids & Baby Gold & Silver Jewellery in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Kids & Baby Gold & Silver Jewellery in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Buy 22K gold baby bangles, nazariya, tiny ear studs & 999 silver gifting articles for children in Ahmedabad.",
     image: "/products/cat-kids.webp",
@@ -175,9 +175,9 @@ export const SEED_CATEGORIES: SeedCategory[] = [
     slug: "wholesale-lots",
     description:
       "Factory-direct bulk lots for jewellery retailers: 18K diamond-ready mounts, 22K ring lots, machine & handmade chain bundles, and bullion coin trays.",
-    seoTitle: "18K Gold, Diamond & Coin Wholesale Lots Ahmedabad | Kapil Jewellers",
+    seoTitle: "18K Gold, Diamond & Coin Wholesale Lots Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Partner with Kapil Jewellers — trusted 18K jewellery wholesalers, ring wholesalers, chain manufacturers & gold/silver coin wholesalers in Ahmedabad.",
+      "Partner with Suvarna Shilpi Jewellers — trusted 18K jewellery wholesalers, ring wholesalers, chain manufacturers & gold/silver coin wholesalers in Ahmedabad.",
     image: "/products/cat-wholesale.webp",
     sortOrder: 12,
     featured: true,
@@ -865,7 +865,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     style: "CLASSIC",
     motif: "chain",
     shortDescription: "Twisted Singapore-link 22K gold chain that shimmers without a pendant.",
-    description: "Direct factory pricing from Kapil Jewellers chain workshop.",
+    description: "Direct factory pricing from Suvarna Shilpi Jewellers chain workshop.",
     tags: ["Singapore Chain", "22K Gold"],
   },
 
@@ -1364,7 +1364,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
   },
   {
     sku: "KJ-GCN-003",
-    name: "5 Gram 24K (999.9) Kapil Mint Gold Coin",
+    name: "5 Gram 24K (999.9) Suvarna Shilpi Mint Gold Coin",
     categorySlug: "gold-coins",
     metal: "GOLD",
     purity: "24K",
@@ -1374,7 +1374,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     gender: "UNISEX",
     style: "CLASSIC",
     motif: "gold-coin",
-    shortDescription: "5g 24K pure gold coin with guaranteed 100% buyback at Kapil Jewellers.",
+    shortDescription: "5g 24K pure gold coin with guaranteed 100% buyback at Suvarna Shilpi Jewellers.",
     description: "Struck to 999.9 fineness with serialized tamper-evident packaging.",
     tags: ["5g Gold Coin", "24K 999", "Investment"],
     isFeatured: true,
@@ -1409,7 +1409,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     style: "CLASSIC",
     motif: "gold-bar",
     shortDescription: "20g investment-grade 999.9 pure gold minted bar.",
-    description: "Direct bullion desk pricing from Kapil Jewellers.",
+    description: "Direct bullion desk pricing from Suvarna Shilpi Jewellers.",
     tags: ["20g Gold Bar", "24K"],
   },
   {
@@ -1491,7 +1491,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     gender: "UNISEX",
     style: "CLASSIC",
     motif: "silver-coin",
-    shortDescription: "50g high-relief 999 silver coin with Kapil Mint seal.",
+    shortDescription: "50g high-relief 999 silver coin with Suvarna Shilpi Mint seal.",
     description: "Auspicious family keepsake and investment silver round.",
     tags: ["50g Silver Coin", "999 Silver"],
     isFeatured: true,
@@ -1639,7 +1639,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     coinYear: "c. 1933 (Princely State of Kutch)",
     coinCondition: "XF • Clear Devanagari & Persian Script",
     shortDescription: "Rare Gujarat Princely State Silver 1 Kori / 5 Kori heritage coin.",
-    description: "Sought-after regional Gujarat numismatic treasure authenticated at Kapil Jewellers.",
+    description: "Sought-after regional Gujarat numismatic treasure authenticated at Suvarna Shilpi Jewellers.",
     tags: ["Kutch Kori", "Gujarat Antique Coin", "Old Silver Coin"],
     isNewArrival: true,
   },
@@ -1926,7 +1926,7 @@ export const SEED_PRODUCTS: SeedProductSpec[] = [
     style: "DESIGNER",
     motif: "wholesale-diamond",
     shortDescription: "10 assorted 18K VVS-EF diamond pendant & earring sets with IGI cards.",
-    description: "Curated B2B fast-moving diamond assortment from Kapil Jewellers diamond manufacturing unit.",
+    description: "Curated B2B fast-moving diamond assortment from Suvarna Shilpi Jewellers diamond manufacturing unit.",
     tags: ["Diamond Wholesale", "18K Diamond", "B2B"],
   },
   {
@@ -2065,7 +2065,7 @@ const EXTRA_CATALOG_ITEMS: Array<{
   { sku: "KJ-OLD-008", name: "1901 Queen Victoria One Rupee Old Silver Coin", categorySlug: "silver-coins", metal: "SILVER", purity: "925", weightGrams: 11.66, makingChargePct: 0, fixedPrice: 2950, occasion: "Collectible", gender: "UNISEX", style: "ANTIQUE", motif: "old-coin", coinYear: "1901 (Last Victoria Year)", coinCondition: "XF • Collector Grade", shortDescription: "Last-year 1901 Victoria Empress silver rupee verified by Govt Approved Valuer.", tags: ["Old Silver Coin", "1901 Victoria"] },
   { sku: "KJ-OLD-009", name: "1919 King George V Half-Rupee (8 Anna) Silver Coin", categorySlug: "silver-coins", metal: "SILVER", purity: "925", weightGrams: 5.83, makingChargePct: 0, fixedPrice: 1450, occasion: "Collectible", gender: "UNISEX", style: "ANTIQUE", motif: "old-coin", coinYear: "1919 (George V)", coinCondition: "VF+ • Clear Date", shortDescription: "Authentic 5.83g silver 8-Anna British India coin.", tags: ["Old Silver Coin", "8 Anna"] },
   { sku: "KJ-GCN-008", name: "0.5 Gram 24K (999.9) Baby Blessings Gold Coin", categorySlug: "gold-coins", metal: "GOLD", purity: "24K", weightGrams: 0.5, makingChargePct: 5.0, occasion: "Gifting", gender: "KIDS", style: "CLASSIC", motif: "gold-coin", shortDescription: "Half-gram 24K pure gold coin in celebratory card.", tags: ["0.5g Gold Coin", "Gift"] },
-  { sku: "KJ-GCN-009", name: "100 Gram 24K (999.9) Kapil Bullion Mint Bar", categorySlug: "gold-coins", metal: "GOLD", purity: "24K", weightGrams: 100.0, makingChargePct: 1.2, occasion: "Investment", gender: "UNISEX", style: "CLASSIC", motif: "gold-bar", shortDescription: "100g 999.9 investment gold bullion bar with serial assay.", tags: ["100g Gold Bar", "Bullion"] },
+  { sku: "KJ-GCN-009", name: "100 Gram 24K (999.9) Suvarna Shilpi Mint Bar", categorySlug: "gold-coins", metal: "GOLD", purity: "24K", weightGrams: 100.0, makingChargePct: 1.2, occasion: "Investment", gender: "UNISEX", style: "CLASSIC", motif: "gold-bar", shortDescription: "100g 999.9 investment gold bullion bar with serial assay.", tags: ["100g Gold Bar", "Bullion"] },
 
   // Extra Men's, Kids' & Wholesale
   { sku: "KJ-MEN-007", name: "22K Geometric Men's Gold Ear Stud (Single)", categorySlug: "mens-jewellery", metal: "GOLD", purity: "22K", weightGrams: 1.5, makingChargePct: 11, occasion: "Everyday", gender: "MEN", style: "CLASSIC", motif: "studs", shortDescription: "Single square-cut 22K gold bali/stud for men.", tags: ["Men's Stud", "22K"] },
@@ -2093,7 +2093,7 @@ const EXTRA_CATALOG_ITEMS: Array<{
 for (const item of EXTRA_CATALOG_ITEMS) {
   SEED_PRODUCTS.push({
     ...item,
-    description: `${item.shortDescription} Hand-finished & quality-checked at Kapil Jewellers (C.G. Road, Navrangpura, Ahmedabad) with full purity guarantee and transparent billing.`,
+    description: `${item.shortDescription} Hand-finished & quality-checked at Suvarna Shilpi Jewellers (C.G. Road, Navrangpura, Ahmedabad) with full purity guarantee and transparent billing.`,
   });
 }
 
@@ -2152,7 +2152,7 @@ export const DEFAULT_TESTIMONIALS = [
     location: "Rajkot (B2B Wholesale Partner)",
     category: "18K Jewellery & Chain Wholesale",
     quote:
-      "Kapil Jewellers' in-house chain and ring manufacturing saves us substantial margin every season. Consistency in 18K finish and timely HUID hallmarking is unmatched.",
+      "Suvarna Shilpi Jewellers' in-house chain and ring manufacturing saves us substantial margin every season. Consistency in 18K finish and timely HUID hallmarking is unmatched.",
     rating: 5,
   },
   {
@@ -2180,7 +2180,7 @@ export const DEFAULT_GALLERY_ITEMS = [
     title: "Navrangpura Heritage Showroom",
     category: "Showroom",
     imageUrl: "/products/hero-bridal.webp",
-    caption: "Warm ivory & royal maroon interiors at Swastik, Bhagwati Chambers, C.G. Road.",
+    caption: "Warm ivory & royal obsidian-gold interiors at C.G. Road, Near Amar Complex, Swastik Society, Navrangpura.",
     sortOrder: 1,
   },
   {
@@ -2225,14 +2225,14 @@ export const DEFAULT_BLOG_POSTS = [
     title: "Why Factory-to-Customer Jewellery Manufacturing Saves You 15–25% in Ahmedabad",
     slug: "factory-to-customer-jewellery-ahmedabad",
     excerpt:
-      "How Kapil Jewellers' in-house Navrangpura craft division eliminates middleman wholesaler markups on 22K gold chains, rings, and bridal sets.",
+      "How Suvarna Shilpi Jewellers' in-house Navrangpura craft division eliminates middleman wholesaler markups on 22K gold chains, rings, and bridal sets.",
     content:
-      "Most retail showrooms purchase finished ornaments from third-party wholesalers and add showroom overheads on top. At Kapil Jewellers (Swastik, Bhagwati Chambers, C.G. Road, Navrangpura), our own manufacturing and handcraft division produces chains, rings, 18K diamond settings, and antique temple pieces directly. That means transparent making charges, custom sizing in days, and heirloom quality straight from our karigar bench to your family.",
+      "Most retail showrooms purchase finished ornaments from third-party wholesalers and add showroom overheads on top. At Suvarna Shilpi Jewellers (C.G. Road, Near Amar Complex, Swastik Society, Navrangpura), our own manufacturing and handcraft division produces chains, rings, 18K diamond settings, and antique temple pieces directly. That means transparent making charges, custom sizing in days, and heirloom quality straight from our karigar bench to your family.",
     coverImage: "/products/cat-antique.webp",
     tags: ["Manufacturing", "Ahmedabad Jewellery", "Factory Direct"],
-    seoTitle: "Factory-to-Customer Jewellery Pricing in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Factory-to-Customer Jewellery Pricing in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Learn how in-house jewellery manufacturing at Kapil Jewellers Navrangpura lowers making charges while raising craftsmanship standards.",
+      "Learn how in-house jewellery manufacturing at Suvarna Shilpi Jewellers Navrangpura lowers making charges while raising craftsmanship standards.",
   },
   {
     title: "How a Govt Approved Valuer Tests & Certifies Your Old Gold, Silver & Antique Coins",
@@ -2240,12 +2240,12 @@ export const DEFAULT_BLOG_POSTS = [
     excerpt:
       "A step-by-step guide to XRF non-destructive purity testing, income-tax/visa/bank valuation reports, and getting the highest buyback payout in Ahmedabad.",
     content:
-      "Whether you are selling old gold jewellery, liquidating inherited silver utensils and old silver coins, or require a formal Valuation Certificate for visa, bank, probate, or tax purposes, working with a Govt Approved Valuer ensures zero guesswork. At Kapil Jewellers, every piece is weighed on calibrated scales and tested transparently via German XRF spectrometry in front of you.",
+      "Whether you are selling old gold jewellery, liquidating inherited silver utensils and old silver coins, or require a formal Valuation Certificate for visa, bank, probate, or tax purposes, working with a Govt Approved Valuer ensures zero guesswork. At Suvarna Shilpi Jewellers, every piece is weighed on calibrated scales and tested transparently via German XRF spectrometry in front of you.",
     coverImage: "/products/hero-coins.webp",
     tags: ["Govt Approved Valuer", "Sell Old Gold", "Old Silver Coins"],
-    seoTitle: "Govt Approved Gold & Silver Valuer in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Govt Approved Gold & Silver Valuer in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
-      "Understand transparent XRF purity testing and official valuation certification at Kapil Jewellers, Navrangpura, Ahmedabad.",
+      "Understand transparent XRF purity testing and official valuation certification at Suvarna Shilpi Jewellers, Navrangpura, Ahmedabad.",
   },
   {
     title: "Guide to Buying & Selling Old Silver Coins in Ahmedabad (Victoria, George V & Princely States)",
@@ -2256,7 +2256,7 @@ export const DEFAULT_BLOG_POSTS = [
       "As established silver coin dealers and old silver coin dealers in Ahmedabad, we inspect hundreds of heritage coins every month. Genuine Queen Victoria, Edward VII, and George V one-rupee coins weigh 11.66 grams in 91.7% (925) silver, whereas post-1940 wartime issues drop to 50% silver. Visit our C.G. Road desk for instant verification, fair market buyback, or certified collector purchases.",
     coverImage: "/products/cat-silver-coins.webp",
     tags: ["Silver Coin Dealer", "Old Silver Coins", "Numismatics"],
-    seoTitle: "Old Silver Coin Dealers in Ahmedabad | Kapil Jewellers",
+    seoTitle: "Old Silver Coin Dealers in Ahmedabad | Suvarna Shilpi Jewellers",
     seoDescription:
       "Spot genuine Victoria, Edward VII, George V & Kutch old silver coins with Ahmedabad's trusted silver coin dealers.",
   },
@@ -2269,8 +2269,8 @@ export const DEFAULT_BLOG_POSTS = [
       "22K (91.6% gold) carries the classic rich yellow warmth prized for Gujarati bridal sets, mangalsutras, and plain gold chains. 18K (75% gold alloyed for strength) is the global benchmark for holding VVS-EF diamonds securely in delicate prongs—and is our fastest-growing wholesale category for modern jewellers.",
     coverImage: "/products/hero-diamond.webp",
     tags: ["18K Wholesale", "22K Gold", "Diamond Jewellery"],
-    seoTitle: "18K vs 22K Gold Jewellery Guide | Kapil Jewellers Ahmedabad",
+    seoTitle: "18K vs 22K Gold Jewellery Guide | Suvarna Shilpi Jewellers Ahmedabad",
     seoDescription:
-      "Compare 18K and 22K gold purity, strength, diamond setting security, and wholesale trends at Kapil Jewellers.",
+      "Compare 18K and 22K gold purity, strength, diamond setting security, and wholesale trends at Suvarna Shilpi Jewellers.",
   },
 ];

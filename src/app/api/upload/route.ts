@@ -8,8 +8,8 @@ import { requireAdminOrStaff } from "@/lib/auth";
 import { checkRateLimit, getClientIp } from "@/lib/security";
 
 const WATERMARK_SVG = Buffer.from(
-  `<svg xmlns="http://www.w3.org/2000/svg" width="240" height="40">
-    <text x="230" y="28" text-anchor="end" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#8B0A12" fill-opacity="0.38">KAPIL JEWELLERS</text>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="260" height="40">
+    <text x="250" y="28" text-anchor="end" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#141210" fill-opacity="0.42">SUVARNA SHILPI</text>
   </svg>`
 );
 

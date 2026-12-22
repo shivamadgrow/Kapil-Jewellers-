@@ -2,7 +2,7 @@ export function buildWhatsAppUrl(
   whatsappNumber: string,
   message: string
 ): string {
-  const digits = whatsappNumber.replace(/\D/g, "") || "919428111356";
+  const digits = whatsappNumber.replace(/\D/g, "") || "919725816464";
   return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
 }
 
@@ -27,7 +27,7 @@ export async function dispatchLeadNotifications(lead: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: "Kapil Jewellers Alerts <alerts@kapiljewellers.in>",
+          from: "Suvarna Shilpi Jewellers Alerts <alerts@suvarnashilpi.in>",
           to: [process.env.ALERT_EMAIL_TO],
           subject: `[${lead.type}] New Lead: ${lead.name} (${lead.phone})`,
           text: [

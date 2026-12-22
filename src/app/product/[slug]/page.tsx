@@ -50,7 +50,7 @@ async function ProductDetailContent({
     sku: product.sku,
     description: product.description,
     image: product.images,
-    brand: { "@type": "Brand", name: "Kapil Jewellers" },
+    brand: { "@type": "Brand", name: "Suvarna Shilpi Jewellers" },
     offers: product.price.isPriceOnRequest
       ? undefined
       : {

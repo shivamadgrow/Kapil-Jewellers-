@@ -38,17 +38,17 @@ const inter = Inter({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://kapiljewellers.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://suvarnashilpi.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default:
-      "Kapil Jewellers — A Govt Approved Valuer | Navrangpura, Ahmedabad (Retail, Wholesale & Old Gold Buyback)",
-    template: "%s | Kapil Jewellers Ahmedabad",
+      "Suvarna Shilpi Jewellers — A Govt Approved Valuer | Navrangpura, Ahmedabad (Retail, Wholesale & Old Gold Buyback)",
+    template: "%s | Suvarna Shilpi Jewellers Ahmedabad",
   },
   description:
-    "Kapil Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer, in-house jewellery & chain manufacturers, 18K & 22K gold/diamond wholesalers, silver & old silver coin dealers, and instant old gold & silver buyers.",
+    "Suvarna Shilpi Jewellers, C.G. Road, Navrangpura, Ahmedabad — Govt Approved Valuer, in-house jewellery & chain manufacturers, 18K & 22K gold/diamond wholesalers, silver & old silver coin dealers, and instant old gold & silver buyers.",
   keywords: [
     "jewellery shop in Navrangpura",
     "jewellers in Ahmedabad",
@@ -61,14 +61,14 @@ export const metadata: Metadata = {
     "diamond jewellery showroom Ahmedabad",
     "18K jewellery wholesale",
     "antique jewellery Ahmedabad",
-    "Kapil Jewellers",
+    "Suvarna Shilpi Jewellers",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: siteUrl,
-    siteName: "Kapil Jewellers — A Govt Approved Valuer",
-    title: "Kapil Jewellers | Govt Approved Valuer & In-House Jewellery Manufacturers, Ahmedabad",
+    siteName: "Suvarna Shilpi Jewellers — A Govt Approved Valuer",
+    title: "Suvarna Shilpi Jewellers | Govt Approved Valuer & In-House Jewellery Manufacturers, Ahmedabad",
     description:
       "Factory-to-customer 22K & 18K gold, certified diamond, wholesale lots, silver & antique coins, and Govt Approved old gold/silver valuation in Navrangpura, Ahmedabad.",
     images: [{ url: "/products/hero-bridal.webp", width: 1200, height: 720 }],
@@ -101,7 +101,7 @@ async function FooterAndFloatingShell() {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "Swastik, Bhagwati Chambers, Chimanlal Girdharlal Road, Cross Road, Navrangpura",
+        "Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura",
       addressLocality: "Ahmedabad",
       addressRegion: "GJ",
       postalCode: "380009",
@@ -147,7 +147,7 @@ export default function RootLayout({
       lang="en"
       className={`${playfair.variable} ${cormorant.variable} ${jost.variable} ${inter.variable} antialiased`}
     >
-      <body className="min-h-screen flex flex-col bg-[#FFFDF9] text-[#1E1B1A]">
+      <body className="min-h-screen flex flex-col bg-[#FDFBF6] text-[#141210]">
         <StoreProvider>
           <Suspense fallback={<SiteHeader settings={DEFAULT_SITE_SETTINGS} />}>
             <HeaderShell />

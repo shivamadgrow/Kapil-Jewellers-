@@ -120,7 +120,7 @@ export async function GET(request: Request) {
     return new NextResponse(csv, {
       headers: {
         "Content-Type": "text/csv; charset=utf-8",
-        "Content-Disposition": `attachment; filename="kapil-jewellers-leads.csv"`,
+        "Content-Disposition": `attachment; filename="suvarna-shilpi-leads.csv"`,
       },
     });
   }

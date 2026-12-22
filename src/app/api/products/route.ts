@@ -134,13 +134,13 @@ export async function POST(request: Request) {
         coinYear: d.coinYear ?? null,
         coinCondition: d.coinCondition ?? null,
         seoTitle:
-          d.seoTitle || `${d.name.trim()} (${d.purity}) | Kapil Jewellers Ahmedabad`,
+          d.seoTitle || `${d.name.trim()} (${d.purity}) | Suvarna Shilpi Jewellers Ahmedabad`,
         seoDescription:
           d.seoDescription ||
-          `${d.shortDescription.trim()} Available at Kapil Jewellers, C.G. Road, Navrangpura, Ahmedabad.`,
+          `${d.shortDescription.trim()} Available at Suvarna Shilpi Jewellers, C.G. Road, Navrangpura, Ahmedabad.`,
         altText:
           d.altText ||
-          `${d.name.trim()} in ${d.purity} ${d.metal.toLowerCase()} — Kapil Jewellers`,
+          `${d.name.trim()} in ${d.purity} ${d.metal.toLowerCase()} — Suvarna Shilpi Jewellers`,
       },
     });
 

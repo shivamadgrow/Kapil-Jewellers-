@@ -124,20 +124,20 @@ export interface ProductWithPrice {
 }
 
 export const DEFAULT_SITE_SETTINGS: SiteSettingsData = {
-  brandName: "Kapil Jewellers",
+  brandName: "Suvarna Shilpi Jewellers",
   tagline: "A Govt Approved Valuer",
   trustedSinceYear: "1998",
   govtValuerLicenceNo: "",
-  phone: "+91 94281 11356",
-  whatsapp: "919428111356",
-  email: "info@kapiljewellers.in",
+  phone: "097258 16464",
+  whatsapp: "919725816464",
+  email: "info@suvarnashilpi.in",
   address:
-    "Swastik, Bhagwati Chambers, Chimanlal Girdharlal Road, Cross Road, Navrangpura, Ahmedabad, Gujarat 380009",
+    "Chimanlal Girdharlal Rd, Near Amar Complex, Swastik Society, Navrangpura, Ahmedabad, Gujarat 380009",
   hours: "Open Daily: 10:30 AM – 8:30 PM",
   googleMapsEmbedUrl:
-    "https://www.google.com/maps?q=Swastik+Bhagwati+Chambers+CG+Road+Navrangpura+Ahmedabad+380009&output=embed",
+    "https://www.google.com/maps?q=Suvarna+Shilpi+Jewellers+Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009&output=embed",
   googleBusinessUrl:
-    "https://maps.google.com/?q=Swastik+Bhagwati+Chambers+CG+Road+Navrangpura+Ahmedabad+380009",
+    "https://maps.google.com/?q=Chimanlal+Girdharlal+Rd+Near+Amar+Complex+Swastik+Society+Navrangpura+Ahmedabad+380009",
   announcementText:
     "Factory-to-Customer Pricing from Our In-House Workshop • Govt Approved Gold & Silver Valuation Daily till 8:30 PM",
   announcementActive: true,
@@ -256,7 +256,7 @@ function getFallbackProducts(
       isBestseller: Boolean(p.isBestseller),
       coinYear: p.coinYear ?? null,
       coinCondition: p.coinCondition ?? null,
-      seoTitle: `${p.name} (${p.purity}) | Kapil Jewellers Ahmedabad`,
+      seoTitle: `${p.name} (${p.purity}) | Suvarna Shilpi Jewellers Ahmedabad`,
       seoDescription: p.shortDescription,
       altText: `${p.name} in ${p.purity} ${p.metal.toLowerCase()}`,
       viewCount: 0,

@@ -37,17 +37,17 @@ async function BuybackContent() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-10 space-y-12">
-      <div className="rounded-3xl bg-gradient-to-r from-[#5E060C] to-[#8B0A12] text-white p-8 sm:p-12 border border-[#C9A96E]/50">
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFB84D] text-[#1E1B1A] text-xs font-bold uppercase tracking-wider">
+      <div className="rounded-3xl bg-gradient-to-r from-[#171411] to-[#141210] text-white p-8 sm:p-12 border border-[#C9A449]/50">
+        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F5D061] text-[#141210] text-xs font-bold uppercase tracking-wider">
           <ShieldCheck className="w-3.5 h-3.5" />
           Govt Approved Valuer • Old Gold & Silver Buyers
         </span>
         <h1 className="font-display text-3xl sm:text-5xl font-bold mt-3">
           Sell Old Gold, Old Silver & Second-Hand Jewellery in Ahmedabad
         </h1>
-        <p className="mt-3 text-sm sm:text-base text-[#EFE5D8]/90 max-w-3xl leading-relaxed">
+        <p className="mt-3 text-sm sm:text-base text-[#EDE4D3]/90 max-w-3xl leading-relaxed">
           Whether it is broken 22K/18K family gold, inherited silver utensils, or old
-          British-India silver coins, Kapil Jewellers offers complete transparency and
+          British-India silver coins, Suvarna Shilpi Jewellers offers complete transparency and
           top-of-market Ahmedabad bullion payouts.
         </p>
       </div>
@@ -59,12 +59,12 @@ async function BuybackContent() {
           return (
             <div
               key={s.title}
-              className="rounded-2xl bg-white border border-[#C9A96E]/45 p-5 shadow-xs space-y-2.5"
+              className="rounded-2xl bg-white border border-[#C9A449]/45 p-5 shadow-xs space-y-2.5"
             >
-              <div className="h-10 w-10 rounded-xl bg-[#8B0A12] text-[#FFB84D] flex items-center justify-center">
+              <div className="h-10 w-10 rounded-xl bg-[#141210] text-[#F5D061] flex items-center justify-center">
                 <Icon className="w-5 h-5" />
               </div>
-              <h2 className="font-display text-lg font-bold text-[#8B0A12]">{s.title}</h2>
+              <h2 className="font-display text-lg font-bold text-[#141210]">{s.title}</h2>
               <p className="text-xs text-[#5A524F] leading-relaxed">{s.desc}</p>
             </div>
           );

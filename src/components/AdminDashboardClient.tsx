@@ -262,7 +262,7 @@ export function AdminDashboardClient({
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "kapil-jewellers-bulk-template.csv";
+    a.download = "suvarna-shilpi-bulk-template.csv";
     a.click();
   };
 
@@ -353,10 +353,10 @@ export function AdminDashboardClient({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 space-y-6">
       {/* Top Bar */}
-      <div className="rounded-2xl bg-gradient-to-r from-[#5E060C] to-[#8B0A12] text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="rounded-2xl bg-gradient-to-r from-[#171411] to-[#141210] text-white p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <p className="text-[11px] font-bold uppercase tracking-widest text-[#FFB84D]">
-            Kapil Jewellers Automation Console • {user.role}
+          <p className="text-[11px] font-bold uppercase tracking-widest text-[#F5D061]">
+            Suvarna Shilpi Jewellers Automation Console • {user.role}
           </p>
           <h1 className="font-display text-2xl sm:text-3xl font-bold">
             Welcome, {user.name}
@@ -365,14 +365,14 @@ export function AdminDashboardClient({
         <div className="flex flex-wrap items-center gap-2.5">
           <a
             href="/api/catalogue/pdf?type=wholesale"
-            download="Kapil-Jewellers-Wholesale-Catalogue.pdf"
-            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#FFB84D] text-[#1E1B1A] text-xs font-bold"
+            download="Suvarna-Shilpi-Wholesale-Catalogue.pdf"
+            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#F5D061] text-[#141210] text-xs font-bold"
           >
             <FileDown className="w-4 h-4" /> Wholesale PDF
           </a>
           <a
             href="/api/catalogue/pdf?type=retail"
-            download="Kapil-Jewellers-Retail-Catalogue.pdf"
+            download="Suvarna-Shilpi-Retail-Catalogue.pdf"
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white/15 text-white text-xs font-bold"
           >
             <FileDown className="w-4 h-4" /> Retail PDF
@@ -395,7 +395,7 @@ export function AdminDashboardClient({
       )}
 
       {/* Tabs */}
-      <div className="flex flex-wrap gap-2 border-b border-[#C9A96E]/35 pb-3">
+      <div className="flex flex-wrap gap-2 border-b border-[#C9A449]/35 pb-3">
         {[
           { id: "overview", label: "Analytics", icon: LayoutDashboard },
           { id: "products", label: `Products (${products.length})`, icon: Gem },
@@ -412,8 +412,8 @@ export function AdminDashboardClient({
               onClick={() => setTab(item.id as typeof tab)}
               className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold transition-all ${
                 tab === item.id
-                  ? "bg-[#8B0A12] text-white shadow-sm"
-                  : "bg-white border border-[#C9A96E]/40 text-[#5A524F] hover:text-[#8B0A12]"
+                  ? "bg-[#141210] text-white shadow-sm"
+                  : "bg-white border border-[#C9A449]/40 text-[#5A524F] hover:text-[#141210]"
               }`}
             >
               <Icon className="w-4 h-4" />
@@ -427,35 +427,35 @@ export function AdminDashboardClient({
       {tab === "overview" && (
         <div className="space-y-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-            <div className="rounded-2xl bg-white border border-[#C9A96E]/45 p-5">
+            <div className="rounded-2xl bg-white border border-[#C9A449]/45 p-5">
               <p className="text-xs font-semibold text-[#5A524F]">Total Products</p>
-              <p className="font-display text-3xl font-bold text-[#8B0A12] mt-1">
+              <p className="font-display text-3xl font-bold text-[#141210] mt-1">
                 {stats.totalProducts || products.length}
               </p>
             </div>
-            <div className="rounded-2xl bg-white border border-[#C9A96E]/45 p-5">
+            <div className="rounded-2xl bg-white border border-[#C9A449]/45 p-5">
               <p className="text-xs font-semibold text-[#5A524F]">Total Leads</p>
-              <p className="font-display text-3xl font-bold text-[#8B0A12] mt-1">
+              <p className="font-display text-3xl font-bold text-[#141210] mt-1">
                 {stats.totalLeads || leads.length}
               </p>
             </div>
             {stats.leadsByType.slice(0, 2).map((lt) => (
-              <div key={lt.type} className="rounded-2xl bg-white border border-[#C9A96E]/45 p-5">
+              <div key={lt.type} className="rounded-2xl bg-white border border-[#C9A449]/45 p-5">
                 <p className="text-xs font-semibold text-[#5A524F]">{lt.type} Leads</p>
-                <p className="font-display text-3xl font-bold text-[#F28C1B] mt-1">
+                <p className="font-display text-3xl font-bold text-[#D4A017] mt-1">
                   {lt.count}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="rounded-2xl bg-white border border-[#C9A96E]/45 p-6">
-            <h2 className="font-display text-xl font-bold text-[#8B0A12] mb-4">
+          <div className="rounded-2xl bg-white border border-[#C9A449]/45 p-6">
+            <h2 className="font-display text-xl font-bold text-[#141210] mb-4">
               Top Viewed & Enquired Designs
             </h2>
             <div className="overflow-x-auto">
               <table className="w-full text-sm text-left">
-                <thead className="text-xs uppercase text-[#5A524F] border-b border-[#F7F1EA]">
+                <thead className="text-xs uppercase text-[#5A524F] border-b border-[#F6F1E7]">
                   <tr>
                     <th className="py-2 pr-4">SKU</th>
                     <th className="py-2 pr-4">Product Name</th>
@@ -463,13 +463,13 @@ export function AdminDashboardClient({
                     <th className="py-2">Enquiries</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#F7F1EA]">
+                <tbody className="divide-y divide-[#F6F1E7]">
                   {stats.topProducts.map((tp) => (
                     <tr key={tp.id}>
                       <td className="py-2.5 pr-4 font-mono text-xs">{tp.sku}</td>
                       <td className="py-2.5 pr-4 font-medium">{tp.name}</td>
                       <td className="py-2.5 pr-4">{tp.viewCount}</td>
-                      <td className="py-2.5 font-bold text-[#8B0A12]">{tp.enquiryCount}</td>
+                      <td className="py-2.5 font-bold text-[#141210]">{tp.enquiryCount}</td>
                     </tr>
                   ))}
                 </tbody>
@@ -485,10 +485,10 @@ export function AdminDashboardClient({
           {/* Add Product Form */}
           <form
             onSubmit={handleCreateProduct}
-            className="lg:col-span-5 rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-3.5"
+            className="lg:col-span-5 rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-3.5"
           >
-            <h2 className="font-display text-xl font-bold text-[#8B0A12] flex items-center gap-2">
-              <Plus className="w-5 h-5 text-[#F28C1B]" /> Add New Product
+            <h2 className="font-display text-xl font-bold text-[#141210] flex items-center gap-2">
+              <Plus className="w-5 h-5 text-[#D4A017]" /> Add New Product
             </h2>
 
             <div className="grid grid-cols-2 gap-3">
@@ -497,12 +497,12 @@ export function AdminDashboardClient({
                 placeholder="SKU (e.g. KJ-GLD-105)"
                 value={newProd.sku}
                 onChange={(e) => setNewProd({ ...newProd, sku: e.target.value.toUpperCase() })}
-                className="px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               />
               <select
                 value={newProd.categoryId}
                 onChange={(e) => setNewProd({ ...newProd, categoryId: e.target.value })}
-                className="px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               >
                 {categories.map((c) => (
                   <option key={c.id} value={c.id}>
@@ -517,14 +517,14 @@ export function AdminDashboardClient({
               placeholder="Product Name"
               value={newProd.name}
               onChange={(e) => setNewProd({ ...newProd, name: e.target.value })}
-              className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+              className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
             />
 
             <div className="grid grid-cols-4 gap-2">
               <select
                 value={newProd.metal}
                 onChange={(e) => setNewProd({ ...newProd, metal: e.target.value })}
-                className="px-2 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-2 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               >
                 <option value="GOLD">GOLD</option>
                 <option value="SILVER">SILVER</option>
@@ -534,7 +534,7 @@ export function AdminDashboardClient({
                 placeholder="Purity (22K)"
                 value={newProd.purity}
                 onChange={(e) => setNewProd({ ...newProd, purity: e.target.value })}
-                className="px-2.5 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-2.5 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               />
               <input
                 type="number"
@@ -542,7 +542,7 @@ export function AdminDashboardClient({
                 placeholder="Wt (g)"
                 value={newProd.weightGrams}
                 onChange={(e) => setNewProd({ ...newProd, weightGrams: e.target.value })}
-                className="px-2.5 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-2.5 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               />
               <input
                 type="number"
@@ -550,7 +550,7 @@ export function AdminDashboardClient({
                 placeholder="Making %"
                 value={newProd.makingChargePct}
                 onChange={(e) => setNewProd({ ...newProd, makingChargePct: e.target.value })}
-                className="px-2.5 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-2.5 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               />
             </div>
 
@@ -559,7 +559,7 @@ export function AdminDashboardClient({
               placeholder="Short description (auto-used for SEO meta)"
               value={newProd.shortDescription}
               onChange={(e) => setNewProd({ ...newProd, shortDescription: e.target.value })}
-              className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+              className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
             />
 
             <div>
@@ -603,16 +603,16 @@ export function AdminDashboardClient({
             <button
               type="submit"
               disabled={creating}
-              className="w-full py-2.5 rounded-xl bg-[#8B0A12] text-white text-xs font-bold hover:bg-[#5E060C]"
+              className="w-full py-2.5 rounded-xl bg-[#141210] text-white text-xs font-bold hover:bg-[#171411]"
             >
               {creating ? "Creating..." : "Create Product with Auto-SEO"}
             </button>
           </form>
 
           {/* Product Table */}
-          <div className="lg:col-span-7 rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-4">
+          <div className="lg:col-span-7 rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-4">
             <div className="flex items-center justify-between gap-3">
-              <h2 className="font-display text-xl font-bold text-[#8B0A12]">
+              <h2 className="font-display text-xl font-bold text-[#141210]">
                 Catalog Inventory
               </h2>
               <input
@@ -620,21 +620,21 @@ export function AdminDashboardClient({
                 value={prodSearch}
                 onChange={(e) => setProdSearch(e.target.value)}
                 placeholder="Filter by SKU or name..."
-                className="px-3 py-1.5 rounded-xl border border-[#C9A96E]/50 text-xs w-56"
+                className="px-3 py-1.5 rounded-xl border border-[#C9A449]/50 text-xs w-56"
               />
             </div>
 
-            <div className="max-h-[540px] overflow-y-auto divide-y divide-[#F7F1EA]">
+            <div className="max-h-[540px] overflow-y-auto divide-y divide-[#F6F1E7]">
               {filteredProducts.slice(0, 60).map((p) => (
                 <div key={p.id} className="py-3 flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3 min-w-0">
                     <img
                       src={p.thumbnail}
                       alt={p.name}
-                      className="w-11 h-11 rounded-lg object-cover border border-[#C9A96E]/30 shrink-0"
+                      className="w-11 h-11 rounded-lg object-cover border border-[#C9A449]/30 shrink-0"
                     />
                     <div className="min-w-0">
-                      <p className="text-xs font-bold text-[#1E1B1A] truncate">{p.name}</p>
+                      <p className="text-xs font-bold text-[#141210] truncate">{p.name}</p>
                       <p className="text-[11px] text-[#5A524F]">
                         {p.sku} • {p.purity} • {p.weightGrams}g • {p.price.displayText}
                       </p>
@@ -648,8 +648,8 @@ export function AdminDashboardClient({
                       }
                       className={`px-2 py-1 rounded-full font-bold ${
                         p.isFeatured
-                          ? "bg-[#F28C1B] text-[#1E1B1A]"
-                          : "bg-[#F7F1EA] text-[#5A524F]"
+                          ? "bg-[#D4A017] text-[#141210]"
+                          : "bg-[#F6F1E7] text-[#5A524F]"
                       }`}
                     >
                       Feat
@@ -661,8 +661,8 @@ export function AdminDashboardClient({
                       }
                       className={`px-2 py-1 rounded-full font-bold ${
                         p.isNewArrival
-                          ? "bg-[#8B0A12] text-white"
-                          : "bg-[#F7F1EA] text-[#5A524F]"
+                          ? "bg-[#141210] text-white"
+                          : "bg-[#F6F1E7] text-[#5A524F]"
                       }`}
                     >
                       New
@@ -688,9 +688,9 @@ export function AdminDashboardClient({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <form
             onSubmit={handleBulkSpreadsheet}
-            className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-4"
+            className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-4"
           >
-            <h2 className="font-display text-xl font-bold text-[#8B0A12]">
+            <h2 className="font-display text-xl font-bold text-[#141210]">
               Bulk Import Products (CSV / Excel .xlsx)
             </h2>
             <p className="text-xs text-[#5A524F]">
@@ -700,14 +700,14 @@ export function AdminDashboardClient({
             <button
               type="button"
               onClick={downloadCsvTemplate}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#8B0A12] text-[#8B0A12] text-xs font-bold"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-[#141210] text-[#141210] text-xs font-bold"
             >
               <FileDown className="w-4 h-4" /> Download Sample CSV Template
             </button>
             <input type="file" name="sheet" accept=".csv,.xlsx,.xls" required className="block text-xs" />
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-xl bg-[#8B0A12] text-white text-xs font-bold"
+              className="px-5 py-2.5 rounded-xl bg-[#141210] text-white text-xs font-bold"
             >
               Import Spreadsheet
             </button>
@@ -716,9 +716,9 @@ export function AdminDashboardClient({
 
           <form
             onSubmit={handleBulkSkuImages}
-            className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-4"
+            className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-4"
           >
-            <h2 className="font-display text-xl font-bold text-[#8B0A12]">
+            <h2 className="font-display text-xl font-bold text-[#141210]">
               Bulk Image Upload (Auto-Mapped by SKU)
             </h2>
             <p className="text-xs text-[#5A524F]">
@@ -729,7 +729,7 @@ export function AdminDashboardClient({
             <input type="file" name="bulkImages" multiple accept="image/*" required className="block text-xs" />
             <button
               type="submit"
-              className="px-5 py-2.5 rounded-xl bg-[#F28C1B] text-[#1E1B1A] text-xs font-bold"
+              className="px-5 py-2.5 rounded-xl bg-[#D4A017] text-[#141210] text-xs font-bold"
             >
               Upload & Auto-Map Images
             </button>
@@ -740,10 +740,10 @@ export function AdminDashboardClient({
 
       {/* TAB 4: LIVE RATES & BUYBACK MARGINS */}
       {tab === "rates" && (
-        <div className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-5">
+        <div className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-5">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div>
-              <h2 className="font-display text-xl font-bold text-[#8B0A12]">
+              <h2 className="font-display text-xl font-bold text-[#141210]">
                 Retail, Wholesale & Buyback Rate Matrix (Per Gram INR)
               </h2>
               <p className="text-xs text-[#5A524F]">
@@ -755,7 +755,7 @@ export function AdminDashboardClient({
                 type="button"
                 onClick={handleSyncLiveApi}
                 disabled={syncingRates}
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-[#8B0A12] text-[#8B0A12] text-xs font-bold"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-[#141210] text-[#141210] text-xs font-bold"
               >
                 <RefreshCw className={`w-3.5 h-3.5 ${syncingRates ? "animate-spin" : ""}`} />
                 Sync Bullion API
@@ -763,7 +763,7 @@ export function AdminDashboardClient({
               <button
                 type="button"
                 onClick={handleSaveRates}
-                className="px-5 py-2 rounded-xl bg-[#8B0A12] text-white text-xs font-bold"
+                className="px-5 py-2 rounded-xl bg-[#141210] text-white text-xs font-bold"
               >
                 Save All Rates
               </button>
@@ -772,7 +772,7 @@ export function AdminDashboardClient({
 
           <div className="overflow-x-auto">
             <table className="w-full text-xs text-left">
-              <thead className="uppercase text-[#5A524F] border-b border-[#F7F1EA]">
+              <thead className="uppercase text-[#5A524F] border-b border-[#F6F1E7]">
                 <tr>
                   <th className="py-2 pr-3">Metal / Purity</th>
                   <th className="py-2 pr-3">Retail Rate (₹/g)</th>
@@ -781,10 +781,10 @@ export function AdminDashboardClient({
                   <th className="py-2">GST (%)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#F7F1EA]">
+              <tbody className="divide-y divide-[#F6F1E7]">
                 {rates.map((r, idx) => (
                   <tr key={r.key}>
-                    <td className="py-3 pr-3 font-bold text-[#8B0A12]">{r.label}</td>
+                    <td className="py-3 pr-3 font-bold text-[#141210]">{r.label}</td>
                     <td className="py-3 pr-3">
                       <input
                         type="number"
@@ -794,7 +794,7 @@ export function AdminDashboardClient({
                           next[idx] = { ...r, retailRatePerGram: Number(e.target.value) };
                           setRates(next);
                         }}
-                        className="w-28 px-2.5 py-1.5 rounded-lg border border-[#C9A96E]/50"
+                        className="w-28 px-2.5 py-1.5 rounded-lg border border-[#C9A449]/50"
                       />
                     </td>
                     <td className="py-3 pr-3">
@@ -806,7 +806,7 @@ export function AdminDashboardClient({
                           next[idx] = { ...r, wholesaleRatePerGram: Number(e.target.value) };
                           setRates(next);
                         }}
-                        className="w-28 px-2.5 py-1.5 rounded-lg border border-[#C9A96E]/50"
+                        className="w-28 px-2.5 py-1.5 rounded-lg border border-[#C9A449]/50"
                       />
                     </td>
                     <td className="py-3 pr-3">
@@ -819,7 +819,7 @@ export function AdminDashboardClient({
                           next[idx] = { ...r, buybackDeductionPct: Number(e.target.value) };
                           setRates(next);
                         }}
-                        className="w-24 px-2.5 py-1.5 rounded-lg border border-[#C9A96E]/50"
+                        className="w-24 px-2.5 py-1.5 rounded-lg border border-[#C9A449]/50"
                       />
                     </td>
                     <td className="py-3">
@@ -832,7 +832,7 @@ export function AdminDashboardClient({
                           next[idx] = { ...r, gstPct: Number(e.target.value) };
                           setRates(next);
                         }}
-                        className="w-20 px-2.5 py-1.5 rounded-lg border border-[#C9A96E]/50"
+                        className="w-20 px-2.5 py-1.5 rounded-lg border border-[#C9A449]/50"
                       />
                     </td>
                   </tr>
@@ -845,13 +845,13 @@ export function AdminDashboardClient({
 
       {/* TAB 5: LEADS CRM */}
       {tab === "leads" && (
-        <div className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-5">
+        <div className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-5">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex flex-wrap gap-2">
               <select
                 value={leadTypeFilter}
                 onChange={(e) => setLeadTypeFilter(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               >
                 <option value="">All Lead Types</option>
                 <option value="RETAIL">Retail</option>
@@ -865,7 +865,7 @@ export function AdminDashboardClient({
               <select
                 value={leadStatusFilter}
                 onChange={(e) => setLeadStatusFilter(e.target.value)}
-                className="px-3 py-2 rounded-xl border border-[#C9A96E]/50 text-xs"
+                className="px-3 py-2 rounded-xl border border-[#C9A449]/50 text-xs"
               >
                 <option value="">All Statuses</option>
                 <option value="NEW">NEW</option>
@@ -877,8 +877,8 @@ export function AdminDashboardClient({
             </div>
             <a
               href="/api/leads?format=csv"
-              download="kapil-jewellers-leads.csv"
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#8B0A12] text-white text-xs font-bold"
+              download="suvarna-shilpi-leads.csv"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#141210] text-white text-xs font-bold"
             >
               <FileDown className="w-4 h-4" /> Export Leads CSV
             </a>
@@ -888,15 +888,15 @@ export function AdminDashboardClient({
             {filteredLeads.map((lead) => (
               <div
                 key={lead.id}
-                className="rounded-xl border border-[#C9A96E]/40 p-4 bg-[#FFFDF9] space-y-2.5"
+                className="rounded-xl border border-[#C9A449]/40 p-4 bg-[#FDFBF6] space-y-2.5"
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="px-2.5 py-0.5 rounded-full bg-[#8B0A12] text-white text-[10px] font-bold">
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#141210] text-white text-[10px] font-bold">
                       {lead.type}
                     </span>
-                    <span className="font-bold text-sm text-[#1E1B1A]">{lead.name}</span>
-                    <span className="text-xs font-semibold text-[#5E060C]">{lead.phone}</span>
+                    <span className="font-bold text-sm text-[#141210]">{lead.name}</span>
+                    <span className="text-xs font-semibold text-[#171411]">{lead.phone}</span>
                     {lead.businessName && (
                       <span className="text-xs text-[#5A524F]">
                         ({lead.businessName} {lead.gstNumber ? `• GST ${lead.gstNumber}` : ""})
@@ -907,11 +907,11 @@ export function AdminDashboardClient({
                     <a
                       href={buildWhatsAppUrl(
                         lead.phone,
-                        `Namaste ${lead.name}, regarding your ${lead.type} enquiry with Kapil Jewellers...`
+                        `Namaste ${lead.name}, regarding your ${lead.type} enquiry with Suvarna Shilpi Jewellers...`
                       )}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#F7F1EA] text-[#8B0A12] text-xs font-bold"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-[#F6F1E7] text-[#141210] text-xs font-bold"
                     >
                       <MessageCircle className="w-3.5 h-3.5" /> Reply
                     </a>
@@ -920,7 +920,7 @@ export function AdminDashboardClient({
                       onChange={(e) =>
                         handleUpdateLead(lead.id, e.target.value, lead.notes || "")
                       }
-                      className="px-2.5 py-1 rounded-lg border border-[#C9A96E]/60 text-xs font-bold"
+                      className="px-2.5 py-1 rounded-lg border border-[#C9A449]/60 text-xs font-bold"
                     >
                       <option value="NEW">NEW</option>
                       <option value="CONTACTED">CONTACTED</option>
@@ -956,7 +956,7 @@ export function AdminDashboardClient({
                         );
                       }
                     }}
-                    className="flex-1 px-3 py-1.5 rounded-lg border border-[#C9A96E]/40 bg-white text-xs"
+                    className="flex-1 px-3 py-1.5 rounded-lg border border-[#C9A449]/40 bg-white text-xs"
                   />
                 </div>
               </div>
@@ -969,9 +969,9 @@ export function AdminDashboardClient({
       {tab === "settings" && (
         <form
           onSubmit={handleSaveSettings}
-          className="rounded-2xl bg-white border border-[#C9A96E]/50 p-6 space-y-5"
+          className="rounded-2xl bg-white border border-[#C9A449]/50 p-6 space-y-5"
         >
-          <h2 className="font-display text-xl font-bold text-[#8B0A12]">
+          <h2 className="font-display text-xl font-bold text-[#141210]">
             Storefront Settings, Govt Licence No., Hours & Offers (Admin Only)
           </h2>
 
@@ -981,7 +981,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.trustedSinceYear}
                 onChange={(e) => setSettings({ ...settings, trustedSinceYear: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -992,7 +992,7 @@ export function AdminDashboardClient({
                 onChange={(e) =>
                   setSettings({ ...settings, govtValuerLicenceNo: e.target.value })
                 }
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1000,7 +1000,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.hours}
                 onChange={(e) => setSettings({ ...settings, hours: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1008,7 +1008,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.phone}
                 onChange={(e) => setSettings({ ...settings, phone: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1016,7 +1016,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.whatsapp}
                 onChange={(e) => setSettings({ ...settings, whatsapp: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1024,7 +1024,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.email}
                 onChange={(e) => setSettings({ ...settings, email: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1036,7 +1036,7 @@ export function AdminDashboardClient({
                 onChange={(e) =>
                   setSettings({ ...settings, retailMarginPct: Number(e.target.value) })
                 }
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div>
@@ -1048,7 +1048,7 @@ export function AdminDashboardClient({
                 onChange={(e) =>
                   setSettings({ ...settings, wholesaleMarginPct: Number(e.target.value) })
                 }
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
           </div>
@@ -1059,7 +1059,7 @@ export function AdminDashboardClient({
               <input
                 value={settings.announcementText}
                 onChange={(e) => setSettings({ ...settings, announcementText: e.target.value })}
-                className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
               />
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -1068,7 +1068,7 @@ export function AdminDashboardClient({
                 <input
                   value={settings.popupTitle}
                   onChange={(e) => setSettings({ ...settings, popupTitle: e.target.value })}
-                  className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                  className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
                 />
               </div>
               <div>
@@ -1076,7 +1076,7 @@ export function AdminDashboardClient({
                 <input
                   value={settings.popupOffer}
                   onChange={(e) => setSettings({ ...settings, popupOffer: e.target.value })}
-                  className="w-full px-3 py-2 rounded-xl border border-[#C9A96E]/50"
+                  className="w-full px-3 py-2 rounded-xl border border-[#C9A449]/50"
                 />
               </div>
             </div>
@@ -1128,7 +1128,7 @@ export function AdminDashboardClient({
 
           <button
             type="submit"
-            className="px-6 py-3 rounded-xl bg-[#8B0A12] text-white text-xs font-bold hover:bg-[#5E060C]"
+            className="px-6 py-3 rounded-xl bg-[#141210] text-white text-xs font-bold hover:bg-[#171411]"
           >
             Save Storefront Configuration
           </button>

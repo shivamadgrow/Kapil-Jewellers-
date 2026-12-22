@@ -17,7 +17,7 @@ function getSecretKey(): Uint8Array {
   const secret =
     process.env.AUTH_SECRET ||
     (process.env.NODE_ENV !== "production"
-      ? "kapil-jewellers-dev-secret-change-in-production-32chars"
+      ? "suvarna-shilpi-dev-secret-change-in-production-32ch"
       : "");
   if (!secret) {
     throw new Error("AUTH_SECRET environment variable is required in production.");
