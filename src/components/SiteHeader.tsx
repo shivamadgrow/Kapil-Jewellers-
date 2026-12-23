@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -35,8 +35,20 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
   const router = useRouter();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  const [openMenu, setOpenMenu] = useState<"collections" | "more" | "lang" | null>(null);
   const [query, setQuery] = useState("");
   const [suggestions, setSuggestions] = useState<SearchSuggestion[]>([]);
+  const navRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const onDocClick = (e: MouseEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        setOpenMenu(null);
+      }
+    };
+    document.addEventListener("mousedown", onDocClick);
+    return () => document.removeEventListener("mousedown", onDocClick);
+  }, []);
 
   useEffect(() => {
     const trimmed = query.trim();
@@ -64,7 +76,32 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
     router.push(`/collections?q=${encodeURIComponent(query.trim())}`);
   };
 
-  const navLinks = [
+  const categoryQuickLinks = [
+    { href: "/collections", label: "All Collections (169+)" },
+    { href: "/gold-jewellery", label: "22K & 18K Gold" },
+    { href: "/diamond-jewellery", label: "Diamond Jewellery" },
+    { href: "/silver-jewellery", label: "Silver & Pooja" },
+    { href: "/antique-jewellery", label: "Antique & Temple" },
+    { href: "/bridal", label: "Bridal Trousseau" },
+    { href: "/chains", label: "Chains (Factory Direct)" },
+    { href: "/rings", label: "Rings & Solitaires" },
+    { href: "/gold-coins", label: "24K Gold Coins & Bars" },
+    { href: "/silver-coins", label: "Silver & Old Coins" },
+    { href: "/mens-jewellery", label: "Men's Jewellery" },
+    { href: "/kids-jewellery", label: "Kids' Jewellery" },
+    { href: "/wholesale-lots", label: "B2B Wholesale Lots" },
+  ];
+
+  const moreLinks = [
+    { href: "/custom-jewellery", label: t.navCustom },
+    { href: "/about", label: t.navAbout },
+    { href: "/gallery", label: "Showroom & Workshop Gallery" },
+    { href: "/blog", label: "Jewellery & Valuation Guides" },
+    { href: "/faq", label: "FAQs" },
+    { href: "/contact", label: t.navContact },
+  ];
+
+  const mobileLinks = [
     { href: "/collections", label: t.navCollections },
     { href: "/wholesale", label: t.navWholesale },
     { href: "/sell-old-gold", label: t.navBuyback },
@@ -75,32 +112,20 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
     { href: "/contact", label: t.navContact },
   ];
 
-  const categoryQuickLinks = [
-    { href: "/gold-jewellery", label: "Gold (22K/18K)" },
-    { href: "/diamond-jewellery", label: "Diamonds" },
-    { href: "/silver-jewellery", label: "Silver & Pooja" },
-    { href: "/gold-coins", label: "Gold Coins" },
-    { href: "/silver-coins", label: "Silver & Old Coins" },
-    { href: "/antique-jewellery", label: "Antique & Temple" },
-    { href: "/chains", label: "Chains" },
-    { href: "/rings", label: "Rings" },
-    { href: "/bridal", label: "Bridal" },
-  ];
-
   return (
-    <header className="sticky top-0 z-50 w-full">
-      {/* Announcement Bar */}
+    <header ref={navRef} className="sticky top-0 z-50 w-full">
+      {/* Slim Top Announcement Bar */}
       {settings.announcementActive && settings.announcementText && (
-        <div className="bg-[#171411] text-[#F7E3A1] text-xs py-1.5 px-4 border-b border-[#C9A449]/30">
+        <div className="bg-[#171411] text-[#F7E3A1] text-[11px] py-1.5 px-4 border-b border-[#C9A449]/25">
           <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
             <p className="truncate font-medium tracking-wide">
               ✦ {settings.announcementText}
             </p>
-            <div className="hidden md:flex items-center gap-4 shrink-0 text-[11px] text-[#F7E3A1]">
+            <div className="hidden md:flex items-center gap-4 shrink-0 text-[#F7E3A1]/90 whitespace-nowrap">
               <span>{settings.hours}</span>
               <a
                 href={`tel:${settings.phone.replace(/\s+/g, "")}`}
-                className="hover:text-white underline-offset-2 hover:underline"
+                className="font-semibold hover:text-white underline-offset-2 hover:underline"
               >
                 {settings.phone}
               </a>
@@ -109,67 +134,171 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
         </div>
       )}
 
-      {/* Main Sticky Blurred Header */}
-      <div className="bg-[#FDFBF6]/92 backdrop-blur-md border-b border-[#C9A449]/35 shadow-sm">
+      {/* Spacious Single-Row Main Header */}
+      <div className="bg-[#FDFBF6]/95 backdrop-blur-md border-b border-[#C9A449]/30 shadow-xs">
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
-          <div className="flex items-center justify-between h-20 gap-3">
-            {/* Brand + Govt Approved Valuer Badge */}
+          <div className="flex items-center justify-between h-[74px] gap-4">
+            {/* Brand Emblem & Wordmark */}
             <Link href="/" className="flex items-center gap-3 shrink-0 group">
               <img
                 src="/logo.svg"
                 alt="Suvarna Shilpi Jewellers — A Govt Approved Valuer"
-                className="h-14 w-14 rounded-full shadow-sm transition-transform duration-300 group-hover:scale-105"
+                className="h-12 w-12 rounded-full shadow-sm transition-transform duration-300 group-hover:scale-105"
               />
-              <div className="flex flex-col">
-                <span className="font-display text-base sm:text-lg font-bold tracking-wider text-[#141210] leading-tight">
-                  SUVARNA SHILPI <span className="italic font-semibold text-[#8A5E06]">Jewellers</span>
+              <div className="flex flex-col whitespace-nowrap">
+                <span className="font-display text-base sm:text-[17px] font-bold tracking-wider text-[#141210] leading-tight">
+                  SUVARNA SHILPI{" "}
+                  <span className="italic font-semibold text-[#8A5E06]">Jewellers</span>
                 </span>
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold tracking-wide text-[#171411] mt-0.5">
-                  <ShieldCheck className="w-3.5 h-3.5 text-[#D4A017]" />
+                <span className="inline-flex items-center gap-1 text-[10.5px] font-semibold tracking-wide text-[#5A5248] mt-0.5">
+                  <ShieldCheck className="w-3 h-3 text-[#D4A017] shrink-0" />
                   {t.govtApprovedBadge}
-                  {settings.govtValuerLicenceNo ? ` • Lic: ${settings.govtValuerLicenceNo}` : ""}
+                  {settings.govtValuerLicenceNo ? ` • ${settings.govtValuerLicenceNo}` : ""}
                 </span>
               </div>
             </Link>
 
-            {/* Desktop Primary Navigation */}
-            <nav className="hidden xl:flex items-center gap-5 text-[13.5px] font-medium text-[#141210]">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="relative py-2 hover:text-[#141210] transition-colors after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:w-0 after:bg-[#D4A017] hover:after:w-full after:transition-all"
+            {/* Spacious Desktop Nav (Strictly Single-Line, No Wrapping) */}
+            <nav className="hidden lg:flex items-center gap-6 text-[13.5px] font-medium text-[#141210]">
+              {/* Collections Dropdown */}
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenMenu((cur) => (cur === "collections" ? null : "collections"))
+                  }
+                  className="inline-flex items-center gap-1 py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
                 >
-                  {link.label}
-                </Link>
-              ))}
+                  <span>{t.navCollections}</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 text-[#8A5E06] transition-transform ${
+                      openMenu === "collections" ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+                {openMenu === "collections" && (
+                  <div className="absolute left-0 top-full mt-2 w-72 rounded-2xl bg-[#FDFBF6] border border-[#C9A449]/50 shadow-xl p-3 grid grid-cols-1 gap-0.5 z-50">
+                    {categoryQuickLinks.map((c) => (
+                      <Link
+                        key={c.href}
+                        href={c.href}
+                        onClick={() => setOpenMenu(null)}
+                        className="px-3 py-2 rounded-xl text-xs font-medium text-[#141210] hover:bg-[#F6F1E7] hover:text-[#8A5E06] transition-colors"
+                      >
+                        {c.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              <Link
+                href="/wholesale"
+                className="py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
+              >
+                {t.navWholesale}
+              </Link>
+
+              <Link
+                href="/sell-old-gold"
+                className="py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
+              >
+                {t.navBuyback}
+              </Link>
+
+              <Link
+                href="/valuation-services"
+                className="py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
+              >
+                {t.navValuation}
+              </Link>
+
+              <Link
+                href="/old-coins"
+                className="py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
+              >
+                {t.navCoins}
+              </Link>
+
+              {/* More Dropdown */}
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenMenu((cur) => (cur === "more" ? null : "more"))
+                  }
+                  className="inline-flex items-center gap-1 py-2 whitespace-nowrap hover:text-[#8A5E06] transition-colors"
+                >
+                  <span>More</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 text-[#8A5E06] transition-transform ${
+                      openMenu === "more" ? "rotate-180" : ""
+                    }`}
+                  />
+                </button>
+                {openMenu === "more" && (
+                  <div className="absolute right-0 top-full mt-2 w-60 rounded-2xl bg-[#FDFBF6] border border-[#C9A449]/50 shadow-xl p-2.5 flex flex-col gap-0.5 z-50">
+                    {moreLinks.map((m) => (
+                      <Link
+                        key={m.href}
+                        href={m.href}
+                        onClick={() => setOpenMenu(null)}
+                        className="px-3 py-2 rounded-xl text-xs font-medium text-[#141210] hover:bg-[#F6F1E7] hover:text-[#8A5E06] transition-colors"
+                      >
+                        {m.label}
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             </nav>
 
-            {/* Actions */}
-            <div className="flex items-center gap-2 sm:gap-2.5">
-              {/* Language Toggle */}
-              <div className="hidden sm:flex items-center bg-[#F6F1E7] border border-[#C9A449]/40 rounded-full p-0.5 text-[11px]">
-                <Globe className="w-3.5 h-3.5 text-[#141210] ml-2 mr-1" />
-                {(["en", "gu", "hi"] as Locale[]).map((loc) => (
-                  <button
-                    key={loc}
-                    type="button"
-                    onClick={() => setLocale(loc)}
-                    className={`px-2 py-1 rounded-full font-medium transition-colors ${
-                      locale === loc
-                        ? "bg-[#141210] text-[#FDFBF6]"
-                        : "text-[#5A524F] hover:text-[#141210]"
-                    }`}
-                  >
-                    {LOCALE_LABELS[loc]}
-                  </button>
-                ))}
+            {/* Right Utility Controls */}
+            <div className="flex items-center gap-2 shrink-0">
+              {/* Compact Language Dropdown */}
+              <div className="relative hidden sm:block">
+                <button
+                  type="button"
+                  onClick={() =>
+                    setOpenMenu((cur) => (cur === "lang" ? null : "lang"))
+                  }
+                  aria-label="Select language"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-[#C9A449]/45 bg-[#F6F1E7]/80 hover:bg-[#F6F1E7] text-xs font-semibold text-[#141210] whitespace-nowrap"
+                >
+                  <Globe className="w-3.5 h-3.5 text-[#8A5E06]" />
+                  <span>{LOCALE_LABELS[locale]}</span>
+                  <ChevronDown className="w-3 h-3 text-[#5A5248]" />
+                </button>
+                {openMenu === "lang" && (
+                  <div className="absolute right-0 top-full mt-2 w-32 rounded-xl bg-[#FDFBF6] border border-[#C9A449]/50 shadow-xl p-1.5 flex flex-col gap-0.5 z-50">
+                    {(["en", "gu", "hi"] as Locale[]).map((loc) => (
+                      <button
+                        key={loc}
+                        type="button"
+                        onClick={() => {
+                          setLocale(loc);
+                          setOpenMenu(null);
+                        }}
+                        className={`px-3 py-1.5 rounded-lg text-left text-xs font-medium transition-colors ${
+                          locale === loc
+                            ? "bg-[#141210] text-[#F5D061]"
+                            : "text-[#141210] hover:bg-[#F6F1E7]"
+                        }`}
+                      >
+                        {LOCALE_LABELS[loc]}
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
 
               {/* Search Trigger */}
               <button
                 type="button"
-                onClick={() => setSearchOpen((v) => !v)}
+                onClick={() => {
+                  setOpenMenu(null);
+                  setSearchOpen((v) => !v);
+                }}
                 aria-label="Search jewellery"
                 className="p-2.5 rounded-full border border-[#C9A449]/40 bg-[#FDFBF6] hover:bg-[#F6F1E7] text-[#141210] transition-colors"
               >
@@ -184,13 +313,13 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
               >
                 <Heart className="w-4 h-4 text-[#141210]" />
                 {wishlist.length > 0 && (
-                  <span className="absolute -top-1 -right-1 h-4 min-w-4 px-1 rounded-full bg-[#D4A017] text-[#FDFBF6] text-[10px] font-bold flex items-center justify-center">
+                  <span className="absolute -top-1 -right-1 h-4 min-w-4 px-1 rounded-full bg-[#D4A017] text-[#141210] text-[10px] font-bold flex items-center justify-center">
                     {wishlist.length}
                   </span>
                 )}
               </Link>
 
-              {/* WhatsApp CTA */}
+              {/* Single-Line WhatsApp CTA */}
               <a
                 href={buildWhatsAppUrl(
                   settings.whatsapp,
@@ -198,41 +327,22 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gradient-to-r from-[#141210] to-[#171411] text-[#FDFBF6] text-xs font-semibold tracking-wide shadow-sm hover:shadow-md hover:from-[#29231D] hover:to-[#1E1A15] transition-all"
+                className="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#141210] text-[#FDFBF6] border border-[#C9A449]/40 text-xs font-semibold tracking-wide whitespace-nowrap shadow-xs hover:bg-[#29231D] transition-all"
               >
-                <MessageCircle className="w-3.5 h-3.5 text-[#F5D061]" />
-                {t.whatsappUs}
+                <MessageCircle className="w-3.5 h-3.5 text-[#F5D061] shrink-0" />
+                <span>WhatsApp</span>
               </a>
 
-              {/* Mobile Menu Button */}
+              {/* Mobile Menu Toggle */}
               <button
                 type="button"
                 onClick={() => setMobileOpen((v) => !v)}
                 aria-label="Toggle navigation menu"
-                className="xl:hidden p-2 rounded-lg border border-[#C9A449]/40 text-[#141210]"
+                className="lg:hidden p-2 rounded-lg border border-[#C9A449]/40 text-[#141210]"
               >
                 {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
               </button>
             </div>
-          </div>
-
-          {/* Secondary Quick Category Strip (Desktop) */}
-          <div className="hidden lg:flex items-center justify-center gap-5 py-2 border-t border-[#C9A449]/20 text-xs text-[#5A524F]">
-            {categoryQuickLinks.map((c) => (
-              <Link
-                key={c.href}
-                href={c.href}
-                className="hover:text-[#141210] font-medium transition-colors"
-              >
-                {c.label}
-              </Link>
-            ))}
-            <Link
-              href="/wholesale-lots"
-              className="text-[#141210] font-semibold inline-flex items-center gap-0.5 hover:text-[#D4A017]"
-            >
-              B2B Wholesale Lots <ChevronDown className="w-3 h-3 -rotate-90" />
-            </Link>
           </div>
         </div>
       </div>
@@ -259,7 +369,7 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
               </div>
               <button
                 type="submit"
-                className="px-5 py-2.5 rounded-xl bg-[#141210] text-white text-sm font-semibold hover:bg-[#171411]"
+                className="px-5 py-2.5 rounded-xl bg-[#141210] text-[#F5D061] text-sm font-semibold hover:bg-[#171411]"
               >
                 Search
               </button>
@@ -284,7 +394,7 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
                         <p className="text-sm font-medium text-[#141210] truncate">
                           {s.name}
                         </p>
-                        <p className="text-[11px] text-[#5A524F]">
+                        <p className="text-[11px] text-[#5A5248]">
                           {s.sku} • {s.metal} {s.purity}
                         </p>
                       </div>
@@ -302,7 +412,7 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
 
       {/* Mobile Navigation Drawer */}
       {mobileOpen && (
-        <div className="xl:hidden bg-[#FDFBF6] border-b border-[#C9A449]/40 shadow-xl px-4 py-5 space-y-4 max-h-[82vh] overflow-y-auto">
+        <div className="lg:hidden bg-[#FDFBF6] border-b border-[#C9A449]/40 shadow-xl px-4 py-5 space-y-4 max-h-[82vh] overflow-y-auto">
           <div className="flex items-center justify-between">
             <span className="text-xs font-semibold uppercase tracking-wider text-[#141210]">
               Language
@@ -314,7 +424,7 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
                   type="button"
                   onClick={() => setLocale(loc)}
                   className={`px-3 py-1 rounded-full text-xs font-medium ${
-                    locale === loc ? "bg-[#141210] text-white" : "text-[#5A524F]"
+                    locale === loc ? "bg-[#141210] text-[#F5D061]" : "text-[#5A5248]"
                   }`}
                 >
                   {LOCALE_LABELS[loc]}
@@ -324,12 +434,12 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
           </div>
 
           <div className="grid grid-cols-2 gap-2 text-sm">
-            {navLinks.map((link) => (
+            {mobileLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setMobileOpen(false)}
-                className="px-3 py-2.5 rounded-lg bg-[#F6F1E7]/70 font-medium text-[#141210] hover:bg-[#141210] hover:text-white transition-colors"
+                className="px-3 py-2.5 rounded-lg bg-[#F6F1E7]/70 font-medium text-[#141210] hover:bg-[#141210] hover:text-[#F5D061] transition-colors"
               >
                 {link.label}
               </Link>
@@ -337,11 +447,11 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
           </div>
 
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#5A524F] mb-2">
+            <p className="text-[11px] font-semibold uppercase tracking-wider text-[#5A5248] mb-2">
               Categories
             </p>
             <div className="flex flex-wrap gap-1.5">
-              {categoryQuickLinks.map((c) => (
+              {categoryQuickLinks.slice(1).map((c) => (
                 <Link
                   key={c.href}
                   href={c.href}
@@ -365,9 +475,9 @@ export function SiteHeader({ settings }: { settings: SiteSettingsData }) {
               href={buildWhatsAppUrl(settings.whatsapp, "Namaste Suvarna Shilpi Jewellers!")}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#141210] text-white text-sm font-semibold"
+              className="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 rounded-xl bg-[#141210] text-[#F5D061] text-sm font-semibold"
             >
-              <MessageCircle className="w-4 h-4 text-[#F5D061]" /> WhatsApp
+              <MessageCircle className="w-4 h-4" /> WhatsApp
             </a>
           </div>
         </div>
